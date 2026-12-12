@@ -1,0 +1,1171 @@
+school_name,region,academic_year,grade,gender,enrollment_count,performance_score,attendance_rate,created_date
+Lincoln Elementary,WEST,2020,K,Male,20,73.4,86.9,2025-12-30
+Lincoln Elementary,SOUTH,2020,K,Female,20,90.4,94.5,2025-12-30
+Lincoln Elementary,EAST,2020,1,Male,16,61.5,95.7,2025-12-30
+Lincoln Elementary,NORTH,2020,1,Female,29,75.9,94.6,2025-12-30
+Lincoln Elementary,EAST,2020,2,Male,32,72.5,92.9,2025-12-30
+Lincoln Elementary,EAST,2020,2,Female,18,70.0,96.3,2025-12-30
+Lincoln Elementary,SOUTH,2020,3,Male,21,72.1,97.4,2025-12-30
+Lincoln Elementary,SOUTH,2020,3,Female,28,69.2,91.5,2025-12-30
+Lincoln Elementary,EAST,2020,4,Male,23,80.7,88.4,2025-12-30
+Lincoln Elementary,EAST,2020,4,Female,18,81.0,88.9,2025-12-30
+Lincoln Elementary,SOUTH,2020,5,Male,31,95.0,94.2,2025-12-30
+Lincoln Elementary,NORTH,2020,5,Female,28,77.2,85.6,2025-12-30
+Lincoln Elementary,SOUTH,2020,6,Male,33,71.2,91.0,2025-12-30
+Lincoln Elementary,EAST,2020,6,Female,35,72.3,85.9,2025-12-30
+Lincoln Elementary,NORTH,2020,7,Male,21,96.3,96.2,2025-12-30
+Lincoln Elementary,SOUTH,2020,7,Female,30,81.3,86.4,2025-12-30
+Lincoln Elementary,NORTH,2020,8,Male,40,93.2,90.1,2025-12-30
+Lincoln Elementary,SOUTH,2020,8,Female,38,91.9,95.3,2025-12-30
+Lincoln Elementary,NORTH,2020,9,Male,26,71.9,89.4,2025-12-30
+Lincoln Elementary,WEST,2020,9,Female,31,91.4,85.6,2025-12-30
+Lincoln Elementary,EAST,2020,10,Male,30,85.0,88.6,2025-12-30
+Lincoln Elementary,NORTH,2020,10,Female,33,78.2,93.4,2025-12-30
+Lincoln Elementary,NORTH,2020,11,Male,36,70.8,85.7,2025-12-30
+Lincoln Elementary,NORTH,2020,11,Female,29,94.7,97.9,2025-12-30
+Lincoln Elementary,WEST,2020,12,Male,33,94.1,91.2,2025-12-30
+Lincoln Elementary,CENTRAL,2020,12,Female,32,89.7,89.3,2025-12-30
+Washington High School,EAST,2020,K,Male,17,86.9,86.3,2025-12-30
+Washington High School,SOUTH,2020,K,Female,29,70.3,87.9,2025-12-30
+Washington High School,NORTH,2020,1,Male,34,84.5,96.1,2025-12-30
+Washington High School,SOUTH,2020,1,Female,24,75.7,85.3,2025-12-30
+Washington High School,CENTRAL,2020,2,Male,15,75.6,89.0,2025-12-30
+Washington High School,WEST,2020,2,Female,35,83.0,94.4,2025-12-30
+Washington High School,WEST,2020,3,Male,20,83.2,87.4,2025-12-30
+Washington High School,NORTH,2020,3,Female,28,93.4,93.2,2025-12-30
+Washington High School,EAST,2020,4,Male,29,87.9,87.0,2025-12-30
+Washington High School,CENTRAL,2020,4,Female,29,69.0,96.9,2025-12-30
+Washington High School,WEST,2020,5,Male,16,83.6,98.0,2025-12-30
+Washington High School,WEST,2020,5,Female,32,82.3,93.5,2025-12-30
+Washington High School,SOUTH,2020,6,Male,31,89.9,94.2,2025-12-30
+Washington High School,NORTH,2020,6,Female,31,82.1,90.2,2025-12-30
+Washington High School,NORTH,2020,7,Male,30,70.6,98.0,2025-12-30
+Washington High School,SOUTH,2020,7,Female,22,93.0,97.5,2025-12-30
+Washington High School,NORTH,2020,8,Male,26,87.6,97.0,2025-12-30
+Washington High School,SOUTH,2020,8,Female,20,81.5,93.7,2025-12-30
+Washington High School,SOUTH,2020,9,Male,32,66.7,87.9,2025-12-30
+Washington High School,CENTRAL,2020,9,Female,31,89.0,96.4,2025-12-30
+Washington High School,NORTH,2020,10,Male,35,80.9,91.6,2025-12-30
+Washington High School,NORTH,2020,10,Female,38,90.8,91.3,2025-12-30
+Washington High School,NORTH,2020,11,Male,43,76.0,91.3,2025-12-30
+Washington High School,WEST,2020,11,Female,45,81.2,87.3,2025-12-30
+Washington High School,NORTH,2020,12,Male,30,83.1,95.8,2025-12-30
+Washington High School,NORTH,2020,12,Female,33,92.4,93.7,2025-12-30
+Roosevelt Middle School,NORTH,2020,K,Male,27,74.6,86.5,2025-12-30
+Roosevelt Middle School,CENTRAL,2020,K,Female,29,83.2,89.8,2025-12-30
+Roosevelt Middle School,EAST,2020,1,Male,27,64.7,89.8,2025-12-30
+Roosevelt Middle School,CENTRAL,2020,1,Female,33,98.4,85.8,2025-12-30
+Roosevelt Middle School,EAST,2020,2,Male,16,90.1,88.6,2025-12-30
+Roosevelt Middle School,SOUTH,2020,2,Female,32,78.9,88.2,2025-12-30
+Roosevelt Middle School,NORTH,2020,3,Male,15,82.0,88.4,2025-12-30
+Roosevelt Middle School,EAST,2020,3,Female,35,73.4,91.3,2025-12-30
+Roosevelt Middle School,WEST,2020,4,Male,15,95.9,95.6,2025-12-30
+Roosevelt Middle School,CENTRAL,2020,4,Female,17,80.0,93.1,2025-12-30
+Roosevelt Middle School,EAST,2020,5,Male,34,76.1,85.5,2025-12-30
+Roosevelt Middle School,SOUTH,2020,5,Female,25,82.9,92.1,2025-12-30
+Roosevelt Middle School,SOUTH,2020,6,Male,34,61.6,85.4,2025-12-30
+Roosevelt Middle School,WEST,2020,6,Female,36,69.1,90.2,2025-12-30
+Roosevelt Middle School,EAST,2020,7,Male,30,91.5,92.0,2025-12-30
+Roosevelt Middle School,CENTRAL,2020,7,Female,28,68.2,86.0,2025-12-30
+Roosevelt Middle School,SOUTH,2020,8,Male,21,93.5,93.9,2025-12-30
+Roosevelt Middle School,SOUTH,2020,8,Female,31,76.1,96.2,2025-12-30
+Roosevelt Middle School,WEST,2020,9,Male,36,84.5,96.8,2025-12-30
+Roosevelt Middle School,SOUTH,2020,9,Female,35,85.7,85.1,2025-12-30
+Roosevelt Middle School,CENTRAL,2020,10,Male,43,79.7,85.9,2025-12-30
+Roosevelt Middle School,CENTRAL,2020,10,Female,43,83.7,86.5,2025-12-30
+Roosevelt Middle School,WEST,2020,11,Male,33,65.3,95.1,2025-12-30
+Roosevelt Middle School,SOUTH,2020,11,Female,30,69.4,95.4,2025-12-30
+Roosevelt Middle School,WEST,2020,12,Male,26,71.5,97.5,2025-12-30
+Roosevelt Middle School,EAST,2020,12,Female,39,77.2,89.2,2025-12-30
+Jefferson Elementary,SOUTH,2020,K,Male,29,86.6,91.4,2025-12-30
+Jefferson Elementary,WEST,2020,K,Female,26,70.8,93.8,2025-12-30
+Jefferson Elementary,CENTRAL,2020,1,Male,21,83.5,85.9,2025-12-30
+Jefferson Elementary,CENTRAL,2020,1,Female,16,64.4,95.3,2025-12-30
+Jefferson Elementary,WEST,2020,2,Male,19,74.2,93.1,2025-12-30
+Jefferson Elementary,SOUTH,2020,2,Female,25,79.3,94.2,2025-12-30
+Jefferson Elementary,NORTH,2020,3,Male,18,81.9,85.7,2025-12-30
+Jefferson Elementary,EAST,2020,3,Female,32,97.7,93.9,2025-12-30
+Jefferson Elementary,NORTH,2020,4,Male,27,76.1,95.9,2025-12-30
+Jefferson Elementary,NORTH,2020,4,Female,25,89.6,92.2,2025-12-30
+Jefferson Elementary,CENTRAL,2020,5,Male,28,74.8,88.5,2025-12-30
+Jefferson Elementary,NORTH,2020,5,Female,28,74.4,92.1,2025-12-30
+Jefferson Elementary,EAST,2020,6,Male,22,71.3,96.9,2025-12-30
+Jefferson Elementary,EAST,2020,6,Female,33,86.2,87.5,2025-12-30
+Jefferson Elementary,EAST,2020,7,Male,31,85.2,98.0,2025-12-30
+Jefferson Elementary,NORTH,2020,7,Female,28,66.4,85.1,2025-12-30
+Jefferson Elementary,EAST,2020,8,Male,28,77.5,86.8,2025-12-30
+Jefferson Elementary,CENTRAL,2020,8,Female,27,79.9,97.9,2025-12-30
+Jefferson Elementary,SOUTH,2020,9,Male,38,72.2,91.2,2025-12-30
+Jefferson Elementary,EAST,2020,9,Female,33,70.4,92.8,2025-12-30
+Jefferson Elementary,CENTRAL,2020,10,Male,40,85.9,93.0,2025-12-30
+Jefferson Elementary,WEST,2020,10,Female,42,81.0,90.7,2025-12-30
+Jefferson Elementary,CENTRAL,2020,11,Male,33,79.0,95.1,2025-12-30
+Jefferson Elementary,CENTRAL,2020,11,Female,45,75.4,89.7,2025-12-30
+Jefferson Elementary,NORTH,2020,12,Male,27,75.1,97.2,2025-12-30
+Jefferson Elementary,CENTRAL,2020,12,Female,35,72.0,93.4,2025-12-30
+Madison High School,NORTH,2020,K,Male,33,79.5,88.9,2025-12-30
+Madison High School,EAST,2020,K,Female,29,64.9,97.7,2025-12-30
+Madison High School,CENTRAL,2020,1,Male,35,83.5,94.5,2025-12-30
+Madison High School,CENTRAL,2020,1,Female,27,94.9,89.6,2025-12-30
+Madison High School,WEST,2020,2,Male,24,69.8,97.0,2025-12-30
+Madison High School,WEST,2020,2,Female,16,81.6,86.4,2025-12-30
+Madison High School,CENTRAL,2020,3,Male,15,71.4,97.5,2025-12-30
+Madison High School,EAST,2020,3,Female,29,89.8,93.7,2025-12-30
+Madison High School,WEST,2020,4,Male,22,75.5,88.9,2025-12-30
+Madison High School,NORTH,2020,4,Female,25,90.5,89.7,2025-12-30
+Madison High School,SOUTH,2020,5,Male,24,86.4,95.4,2025-12-30
+Madison High School,NORTH,2020,5,Female,23,69.8,88.1,2025-12-30
+Madison High School,SOUTH,2020,6,Male,30,78.5,93.3,2025-12-30
+Madison High School,CENTRAL,2020,6,Female,32,75.2,86.4,2025-12-30
+Madison High School,EAST,2020,7,Male,28,83.9,97.8,2025-12-30
+Madison High School,NORTH,2020,7,Female,36,92.6,86.1,2025-12-30
+Madison High School,WEST,2020,8,Male,35,95.1,94.8,2025-12-30
+Madison High School,WEST,2020,8,Female,23,82.9,91.3,2025-12-30
+Madison High School,CENTRAL,2020,9,Male,40,89.5,96.0,2025-12-30
+Madison High School,SOUTH,2020,9,Female,37,75.7,88.1,2025-12-30
+Madison High School,SOUTH,2020,10,Male,38,66.0,90.4,2025-12-30
+Madison High School,SOUTH,2020,10,Female,31,84.4,93.8,2025-12-30
+Madison High School,CENTRAL,2020,11,Male,33,94.0,93.0,2025-12-30
+Madison High School,SOUTH,2020,11,Female,36,90.1,85.5,2025-12-30
+Madison High School,WEST,2020,12,Male,31,75.3,85.8,2025-12-30
+Madison High School,NORTH,2020,12,Female,37,96.5,92.3,2025-12-30
+Monroe Middle School,EAST,2020,K,Male,33,68.7,88.6,2025-12-30
+Monroe Middle School,NORTH,2020,K,Female,24,67.1,91.6,2025-12-30
+Monroe Middle School,SOUTH,2020,1,Male,26,94.4,97.3,2025-12-30
+Monroe Middle School,SOUTH,2020,1,Female,22,70.2,93.7,2025-12-30
+Monroe Middle School,WEST,2020,2,Male,30,97.1,85.0,2025-12-30
+Monroe Middle School,SOUTH,2020,2,Female,32,66.7,89.4,2025-12-30
+Monroe Middle School,CENTRAL,2020,3,Male,29,92.9,92.5,2025-12-30
+Monroe Middle School,CENTRAL,2020,3,Female,26,74.2,89.7,2025-12-30
+Monroe Middle School,CENTRAL,2020,4,Male,23,84.5,90.2,2025-12-30
+Monroe Middle School,NORTH,2020,4,Female,27,83.4,91.6,2025-12-30
+Monroe Middle School,NORTH,2020,5,Male,28,84.7,85.1,2025-12-30
+Monroe Middle School,EAST,2020,5,Female,28,76.2,91.2,2025-12-30
+Monroe Middle School,EAST,2020,6,Male,37,85.8,93.8,2025-12-30
+Monroe Middle School,CENTRAL,2020,6,Female,39,76.3,85.2,2025-12-30
+Monroe Middle School,SOUTH,2020,7,Male,32,75.9,93.1,2025-12-30
+Monroe Middle School,NORTH,2020,7,Female,25,94.4,90.0,2025-12-30
+Monroe Middle School,EAST,2020,8,Male,22,74.6,89.5,2025-12-30
+Monroe Middle School,SOUTH,2020,8,Female,39,75.6,96.8,2025-12-30
+Monroe Middle School,WEST,2020,9,Male,29,69.8,92.8,2025-12-30
+Monroe Middle School,EAST,2020,9,Female,37,66.4,94.3,2025-12-30
+Monroe Middle School,NORTH,2020,10,Male,30,90.6,89.3,2025-12-30
+Monroe Middle School,EAST,2020,10,Female,44,96.8,89.2,2025-12-30
+Monroe Middle School,SOUTH,2020,11,Male,33,75.6,86.8,2025-12-30
+Monroe Middle School,EAST,2020,11,Female,36,79.5,93.5,2025-12-30
+Monroe Middle School,EAST,2020,12,Male,41,79.8,93.6,2025-12-30
+Monroe Middle School,NORTH,2020,12,Female,44,61.2,89.6,2025-12-30
+Adams Elementary,CENTRAL,2020,K,Male,19,74.6,90.2,2025-12-30
+Adams Elementary,EAST,2020,K,Female,27,92.2,95.2,2025-12-30
+Adams Elementary,SOUTH,2020,1,Male,34,76.3,95.5,2025-12-30
+Adams Elementary,WEST,2020,1,Female,22,94.9,87.7,2025-12-30
+Adams Elementary,CENTRAL,2020,2,Male,20,86.8,87.2,2025-12-30
+Adams Elementary,CENTRAL,2020,2,Female,21,89.1,88.8,2025-12-30
+Adams Elementary,WEST,2020,3,Male,24,83.3,90.6,2025-12-30
+Adams Elementary,EAST,2020,3,Female,20,89.9,96.3,2025-12-30
+Adams Elementary,WEST,2020,4,Male,30,91.5,96.8,2025-12-30
+Adams Elementary,EAST,2020,4,Female,34,63.2,93.7,2025-12-30
+Adams Elementary,EAST,2020,5,Male,20,88.4,93.8,2025-12-30
+Adams Elementary,WEST,2020,5,Female,20,72.3,90.1,2025-12-30
+Adams Elementary,CENTRAL,2020,6,Male,37,97.4,97.7,2025-12-30
+Adams Elementary,NORTH,2020,6,Female,25,88.9,89.7,2025-12-30
+Adams Elementary,NORTH,2020,7,Male,24,87.8,87.9,2025-12-30
+Adams Elementary,NORTH,2020,7,Female,21,87.3,91.1,2025-12-30
+Adams Elementary,CENTRAL,2020,8,Male,31,94.6,94.1,2025-12-30
+Adams Elementary,CENTRAL,2020,8,Female,38,76.8,96.2,2025-12-30
+Adams Elementary,NORTH,2020,9,Male,34,90.0,97.5,2025-12-30
+Adams Elementary,NORTH,2020,9,Female,36,73.1,95.0,2025-12-30
+Adams Elementary,SOUTH,2020,10,Male,40,76.8,88.3,2025-12-30
+Adams Elementary,CENTRAL,2020,10,Female,27,91.4,89.5,2025-12-30
+Adams Elementary,EAST,2020,11,Male,35,78.0,85.3,2025-12-30
+Adams Elementary,CENTRAL,2020,11,Female,30,93.1,88.5,2025-12-30
+Adams Elementary,EAST,2020,12,Male,34,64.8,93.1,2025-12-30
+Adams Elementary,SOUTH,2020,12,Female,34,89.9,91.5,2025-12-30
+Jackson High School,NORTH,2020,K,Male,33,89.0,96.5,2025-12-30
+Jackson High School,NORTH,2020,K,Female,24,70.6,90.8,2025-12-30
+Jackson High School,SOUTH,2020,1,Male,28,68.1,92.1,2025-12-30
+Jackson High School,EAST,2020,1,Female,30,90.2,88.5,2025-12-30
+Jackson High School,WEST,2020,2,Male,34,88.1,90.0,2025-12-30
+Jackson High School,WEST,2020,2,Female,34,69.3,95.4,2025-12-30
+Jackson High School,WEST,2020,3,Male,20,70.8,86.1,2025-12-30
+Jackson High School,EAST,2020,3,Female,19,72.4,87.0,2025-12-30
+Jackson High School,CENTRAL,2020,4,Male,18,68.5,96.5,2025-12-30
+Jackson High School,WEST,2020,4,Female,15,87.4,97.9,2025-12-30
+Jackson High School,EAST,2020,5,Male,15,86.5,96.8,2025-12-30
+Jackson High School,CENTRAL,2020,5,Female,31,82.7,94.0,2025-12-30
+Jackson High School,NORTH,2020,6,Male,25,65.0,91.3,2025-12-30
+Jackson High School,SOUTH,2020,6,Female,25,70.3,89.5,2025-12-30
+Jackson High School,NORTH,2020,7,Male,24,86.2,92.2,2025-12-30
+Jackson High School,EAST,2020,7,Female,30,94.3,96.8,2025-12-30
+Jackson High School,CENTRAL,2020,8,Male,37,75.8,94.6,2025-12-30
+Jackson High School,SOUTH,2020,8,Female,22,95.3,94.7,2025-12-30
+Jackson High School,NORTH,2020,9,Male,32,76.0,86.4,2025-12-30
+Jackson High School,EAST,2020,9,Female,40,81.1,90.7,2025-12-30
+Jackson High School,CENTRAL,2020,10,Male,28,83.3,96.9,2025-12-30
+Jackson High School,CENTRAL,2020,10,Female,33,74.7,88.5,2025-12-30
+Jackson High School,WEST,2020,11,Male,27,72.6,91.2,2025-12-30
+Jackson High School,NORTH,2020,11,Female,30,83.3,96.2,2025-12-30
+Jackson High School,NORTH,2020,12,Male,25,68.1,95.3,2025-12-30
+Jackson High School,EAST,2020,12,Female,28,71.9,91.1,2025-12-30
+Van Buren Middle School,EAST,2020,K,Male,24,61.8,93.5,2025-12-30
+Van Buren Middle School,CENTRAL,2020,K,Female,19,93.1,90.1,2025-12-30
+Van Buren Middle School,NORTH,2020,1,Male,32,80.4,85.6,2025-12-30
+Van Buren Middle School,SOUTH,2020,1,Female,23,93.4,88.1,2025-12-30
+Van Buren Middle School,EAST,2020,2,Male,15,73.2,87.9,2025-12-30
+Van Buren Middle School,EAST,2020,2,Female,15,71.6,87.0,2025-12-30
+Van Buren Middle School,SOUTH,2020,3,Male,17,73.3,88.8,2025-12-30
+Van Buren Middle School,SOUTH,2020,3,Female,23,72.4,89.0,2025-12-30
+Van Buren Middle School,NORTH,2020,4,Male,24,93.6,92.4,2025-12-30
+Van Buren Middle School,SOUTH,2020,4,Female,17,92.0,86.7,2025-12-30
+Van Buren Middle School,CENTRAL,2020,5,Male,25,74.6,87.0,2025-12-30
+Van Buren Middle School,NORTH,2020,5,Female,28,85.4,85.6,2025-12-30
+Van Buren Middle School,SOUTH,2020,6,Male,36,89.0,87.7,2025-12-30
+Van Buren Middle School,SOUTH,2020,6,Female,39,83.9,94.7,2025-12-30
+Van Buren Middle School,EAST,2020,7,Male,39,90.6,92.3,2025-12-30
+Van Buren Middle School,WEST,2020,7,Female,40,77.0,97.4,2025-12-30
+Van Buren Middle School,EAST,2020,8,Male,26,70.6,95.5,2025-12-30
+Van Buren Middle School,NORTH,2020,8,Female,28,76.5,85.1,2025-12-30
+Van Buren Middle School,CENTRAL,2020,9,Male,44,73.5,86.4,2025-12-30
+Van Buren Middle School,NORTH,2020,9,Female,36,84.1,94.8,2025-12-30
+Van Buren Middle School,EAST,2020,10,Male,32,74.5,97.5,2025-12-30
+Van Buren Middle School,EAST,2020,10,Female,33,65.6,94.5,2025-12-30
+Van Buren Middle School,EAST,2020,11,Male,27,90.1,85.0,2025-12-30
+Van Buren Middle School,NORTH,2020,11,Female,30,87.0,96.6,2025-12-30
+Van Buren Middle School,CENTRAL,2020,12,Male,31,97.1,85.9,2025-12-30
+Van Buren Middle School,NORTH,2020,12,Female,33,85.9,87.0,2025-12-30
+Lincoln Elementary,WEST,2021,K,Male,15,67.0,93.7,2025-12-30
+Lincoln Elementary,SOUTH,2021,K,Female,28,91.8,93.9,2025-12-30
+Lincoln Elementary,SOUTH,2021,1,Male,21,76.7,96.3,2025-12-30
+Lincoln Elementary,WEST,2021,1,Female,20,75.7,87.2,2025-12-30
+Lincoln Elementary,SOUTH,2021,2,Male,23,74.9,87.7,2025-12-30
+Lincoln Elementary,CENTRAL,2021,2,Female,21,88.3,85.9,2025-12-30
+Lincoln Elementary,CENTRAL,2021,3,Male,27,68.7,95.2,2025-12-30
+Lincoln Elementary,SOUTH,2021,3,Female,20,80.2,90.7,2025-12-30
+Lincoln Elementary,CENTRAL,2021,4,Male,31,94.9,88.5,2025-12-30
+Lincoln Elementary,WEST,2021,4,Female,16,88.6,85.9,2025-12-30
+Lincoln Elementary,WEST,2021,5,Male,19,82.9,92.0,2025-12-30
+Lincoln Elementary,WEST,2021,5,Female,32,89.1,89.3,2025-12-30
+Lincoln Elementary,WEST,2021,6,Male,26,85.3,94.5,2025-12-30
+Lincoln Elementary,NORTH,2021,6,Female,29,81.9,95.0,2025-12-30
+Lincoln Elementary,WEST,2021,7,Male,23,86.6,87.4,2025-12-30
+Lincoln Elementary,SOUTH,2021,7,Female,35,84.0,86.5,2025-12-30
+Lincoln Elementary,CENTRAL,2021,8,Male,28,92.4,97.6,2025-12-30
+Lincoln Elementary,SOUTH,2021,8,Female,28,65.1,97.1,2025-12-30
+Lincoln Elementary,CENTRAL,2021,9,Male,28,65.8,96.5,2025-12-30
+Lincoln Elementary,NORTH,2021,9,Female,32,71.8,97.5,2025-12-30
+Lincoln Elementary,SOUTH,2021,10,Male,28,88.2,93.9,2025-12-30
+Lincoln Elementary,EAST,2021,10,Female,27,65.5,96.6,2025-12-30
+Lincoln Elementary,WEST,2021,11,Male,28,71.5,93.6,2025-12-30
+Lincoln Elementary,CENTRAL,2021,11,Female,43,77.4,91.9,2025-12-30
+Lincoln Elementary,SOUTH,2021,12,Male,31,71.6,88.9,2025-12-30
+Lincoln Elementary,NORTH,2021,12,Female,40,77.3,91.9,2025-12-30
+Washington High School,CENTRAL,2021,K,Male,17,80.9,87.0,2025-12-30
+Washington High School,NORTH,2021,K,Female,23,88.1,90.5,2025-12-30
+Washington High School,NORTH,2021,1,Male,15,65.2,92.3,2025-12-30
+Washington High School,EAST,2021,1,Female,31,86.6,88.9,2025-12-30
+Washington High School,SOUTH,2021,2,Male,16,89.7,90.6,2025-12-30
+Washington High School,SOUTH,2021,2,Female,33,93.1,89.2,2025-12-30
+Washington High School,NORTH,2021,3,Male,27,81.4,91.5,2025-12-30
+Washington High School,CENTRAL,2021,3,Female,33,91.0,93.0,2025-12-30
+Washington High School,SOUTH,2021,4,Male,35,79.5,87.8,2025-12-30
+Washington High School,WEST,2021,4,Female,30,78.0,97.5,2025-12-30
+Washington High School,EAST,2021,5,Male,21,80.9,93.0,2025-12-30
+Washington High School,SOUTH,2021,5,Female,23,90.0,96.0,2025-12-30
+Washington High School,CENTRAL,2021,6,Male,28,83.5,97.1,2025-12-30
+Washington High School,EAST,2021,6,Female,30,79.7,91.8,2025-12-30
+Washington High School,NORTH,2021,7,Male,36,84.1,86.9,2025-12-30
+Washington High School,EAST,2021,7,Female,29,65.7,95.1,2025-12-30
+Washington High School,WEST,2021,8,Male,37,70.2,95.0,2025-12-30
+Washington High School,EAST,2021,8,Female,37,87.1,86.5,2025-12-30
+Washington High School,EAST,2021,9,Male,36,82.5,88.8,2025-12-30
+Washington High School,WEST,2021,9,Female,35,93.2,86.4,2025-12-30
+Washington High School,CENTRAL,2021,10,Male,42,67.3,93.9,2025-12-30
+Washington High School,SOUTH,2021,10,Female,30,98.2,95.4,2025-12-30
+Washington High School,WEST,2021,11,Male,44,70.5,89.6,2025-12-30
+Washington High School,CENTRAL,2021,11,Female,26,89.6,87.0,2025-12-30
+Washington High School,NORTH,2021,12,Male,44,85.8,89.6,2025-12-30
+Washington High School,CENTRAL,2021,12,Female,30,82.8,97.5,2025-12-30
+Roosevelt Middle School,SOUTH,2021,K,Male,34,71.8,91.4,2025-12-30
+Roosevelt Middle School,EAST,2021,K,Female,20,67.8,85.3,2025-12-30
+Roosevelt Middle School,NORTH,2021,1,Male,21,66.7,85.7,2025-12-30
+Roosevelt Middle School,CENTRAL,2021,1,Female,25,91.3,88.1,2025-12-30
+Roosevelt Middle School,EAST,2021,2,Male,35,70.2,96.8,2025-12-30
+Roosevelt Middle School,WEST,2021,2,Female,20,78.7,94.0,2025-12-30
+Roosevelt Middle School,EAST,2021,3,Male,17,72.1,88.9,2025-12-30
+Roosevelt Middle School,EAST,2021,3,Female,15,67.4,92.7,2025-12-30
+Roosevelt Middle School,NORTH,2021,4,Male,35,95.1,85.1,2025-12-30
+Roosevelt Middle School,EAST,2021,4,Female,18,91.3,88.3,2025-12-30
+Roosevelt Middle School,SOUTH,2021,5,Male,16,71.3,90.2,2025-12-30
+Roosevelt Middle School,NORTH,2021,5,Female,22,74.5,89.5,2025-12-30
+Roosevelt Middle School,CENTRAL,2021,6,Male,40,96.0,92.0,2025-12-30
+Roosevelt Middle School,CENTRAL,2021,6,Female,25,91.8,93.0,2025-12-30
+Roosevelt Middle School,SOUTH,2021,7,Male,33,85.8,88.4,2025-12-30
+Roosevelt Middle School,SOUTH,2021,7,Female,24,72.7,85.3,2025-12-30
+Roosevelt Middle School,CENTRAL,2021,8,Male,40,83.6,93.3,2025-12-30
+Roosevelt Middle School,NORTH,2021,8,Female,38,94.9,87.2,2025-12-30
+Roosevelt Middle School,CENTRAL,2021,9,Male,34,97.4,97.6,2025-12-30
+Roosevelt Middle School,WEST,2021,9,Female,34,69.9,93.5,2025-12-30
+Roosevelt Middle School,WEST,2021,10,Male,27,76.5,87.4,2025-12-30
+Roosevelt Middle School,NORTH,2021,10,Female,38,91.3,93.3,2025-12-30
+Roosevelt Middle School,SOUTH,2021,11,Male,41,74.6,87.3,2025-12-30
+Roosevelt Middle School,NORTH,2021,11,Female,28,87.6,87.3,2025-12-30
+Roosevelt Middle School,SOUTH,2021,12,Male,32,83.7,96.0,2025-12-30
+Roosevelt Middle School,CENTRAL,2021,12,Female,34,76.0,88.7,2025-12-30
+Jefferson Elementary,NORTH,2021,K,Male,19,75.6,89.6,2025-12-30
+Jefferson Elementary,CENTRAL,2021,K,Female,17,94.1,93.0,2025-12-30
+Jefferson Elementary,EAST,2021,1,Male,22,83.2,90.0,2025-12-30
+Jefferson Elementary,EAST,2021,1,Female,33,86.3,96.1,2025-12-30
+Jefferson Elementary,WEST,2021,2,Male,26,95.0,86.3,2025-12-30
+Jefferson Elementary,EAST,2021,2,Female,27,78.6,94.8,2025-12-30
+Jefferson Elementary,NORTH,2021,3,Male,35,67.3,93.3,2025-12-30
+Jefferson Elementary,WEST,2021,3,Female,33,69.1,92.3,2025-12-30
+Jefferson Elementary,EAST,2021,4,Male,17,88.9,85.8,2025-12-30
+Jefferson Elementary,SOUTH,2021,4,Female,24,79.8,93.7,2025-12-30
+Jefferson Elementary,NORTH,2021,5,Male,27,61.4,87.0,2025-12-30
+Jefferson Elementary,WEST,2021,5,Female,23,72.1,96.3,2025-12-30
+Jefferson Elementary,SOUTH,2021,6,Male,36,88.6,90.8,2025-12-30
+Jefferson Elementary,WEST,2021,6,Female,31,90.3,88.5,2025-12-30
+Jefferson Elementary,WEST,2021,7,Male,25,74.7,90.4,2025-12-30
+Jefferson Elementary,WEST,2021,7,Female,38,65.4,85.4,2025-12-30
+Jefferson Elementary,SOUTH,2021,8,Male,28,74.4,96.1,2025-12-30
+Jefferson Elementary,SOUTH,2021,8,Female,20,84.3,87.5,2025-12-30
+Jefferson Elementary,CENTRAL,2021,9,Male,26,67.3,91.5,2025-12-30
+Jefferson Elementary,CENTRAL,2021,9,Female,35,89.4,90.2,2025-12-30
+Jefferson Elementary,SOUTH,2021,10,Male,25,63.6,95.8,2025-12-30
+Jefferson Elementary,WEST,2021,10,Female,38,62.4,87.4,2025-12-30
+Jefferson Elementary,EAST,2021,11,Male,44,75.5,86.8,2025-12-30
+Jefferson Elementary,EAST,2021,11,Female,34,72.2,88.0,2025-12-30
+Jefferson Elementary,SOUTH,2021,12,Male,44,72.2,97.6,2025-12-30
+Jefferson Elementary,EAST,2021,12,Female,45,87.7,85.1,2025-12-30
+Madison High School,NORTH,2021,K,Male,26,81.1,90.0,2025-12-30
+Madison High School,SOUTH,2021,K,Female,16,74.4,86.0,2025-12-30
+Madison High School,EAST,2021,1,Male,24,82.6,92.4,2025-12-30
+Madison High School,CENTRAL,2021,1,Female,26,73.4,87.6,2025-12-30
+Madison High School,NORTH,2021,2,Male,24,71.5,87.9,2025-12-30
+Madison High School,NORTH,2021,2,Female,26,91.3,89.5,2025-12-30
+Madison High School,CENTRAL,2021,3,Male,16,76.2,87.4,2025-12-30
+Madison High School,NORTH,2021,3,Female,28,69.1,87.1,2025-12-30
+Madison High School,CENTRAL,2021,4,Male,30,91.0,90.2,2025-12-30
+Madison High School,SOUTH,2021,4,Female,28,92.6,90.4,2025-12-30
+Madison High School,EAST,2021,5,Male,30,93.2,94.0,2025-12-30
+Madison High School,WEST,2021,5,Female,19,72.5,86.7,2025-12-30
+Madison High School,CENTRAL,2021,6,Male,33,89.7,95.6,2025-12-30
+Madison High School,NORTH,2021,6,Female,29,94.0,97.1,2025-12-30
+Madison High School,WEST,2021,7,Male,31,73.9,88.4,2025-12-30
+Madison High School,CENTRAL,2021,7,Female,32,89.3,86.8,2025-12-30
+Madison High School,NORTH,2021,8,Male,32,73.9,86.5,2025-12-30
+Madison High School,NORTH,2021,8,Female,25,81.8,87.0,2025-12-30
+Madison High School,WEST,2021,9,Male,45,81.9,85.8,2025-12-30
+Madison High School,WEST,2021,9,Female,27,86.7,90.3,2025-12-30
+Madison High School,WEST,2021,10,Male,43,71.5,89.0,2025-12-30
+Madison High School,SOUTH,2021,10,Female,28,69.3,94.1,2025-12-30
+Madison High School,NORTH,2021,11,Male,31,98.4,89.5,2025-12-30
+Madison High School,NORTH,2021,11,Female,26,65.5,93.3,2025-12-30
+Madison High School,CENTRAL,2021,12,Male,42,74.0,89.1,2025-12-30
+Madison High School,WEST,2021,12,Female,25,84.4,86.2,2025-12-30
+Monroe Middle School,CENTRAL,2021,K,Male,27,91.6,89.1,2025-12-30
+Monroe Middle School,SOUTH,2021,K,Female,27,76.6,90.4,2025-12-30
+Monroe Middle School,WEST,2021,1,Male,17,62.3,90.3,2025-12-30
+Monroe Middle School,NORTH,2021,1,Female,22,67.8,90.5,2025-12-30
+Monroe Middle School,WEST,2021,2,Male,30,79.5,96.3,2025-12-30
+Monroe Middle School,WEST,2021,2,Female,27,81.7,87.8,2025-12-30
+Monroe Middle School,SOUTH,2021,3,Male,24,89.5,98.0,2025-12-30
+Monroe Middle School,SOUTH,2021,3,Female,24,70.7,95.9,2025-12-30
+Monroe Middle School,EAST,2021,4,Male,18,62.4,90.6,2025-12-30
+Monroe Middle School,WEST,2021,4,Female,34,67.2,88.6,2025-12-30
+Monroe Middle School,CENTRAL,2021,5,Male,19,75.4,88.5,2025-12-30
+Monroe Middle School,NORTH,2021,5,Female,33,91.3,92.4,2025-12-30
+Monroe Middle School,EAST,2021,6,Male,21,80.6,91.9,2025-12-30
+Monroe Middle School,EAST,2021,6,Female,28,68.2,91.9,2025-12-30
+Monroe Middle School,CENTRAL,2021,7,Male,36,79.9,85.7,2025-12-30
+Monroe Middle School,NORTH,2021,7,Female,34,64.6,93.9,2025-12-30
+Monroe Middle School,SOUTH,2021,8,Male,26,95.2,87.9,2025-12-30
+Monroe Middle School,WEST,2021,8,Female,20,78.7,87.4,2025-12-30
+Monroe Middle School,EAST,2021,9,Male,25,70.0,90.1,2025-12-30
+Monroe Middle School,SOUTH,2021,9,Female,33,74.8,96.2,2025-12-30
+Monroe Middle School,EAST,2021,10,Male,41,80.4,95.1,2025-12-30
+Monroe Middle School,SOUTH,2021,10,Female,39,74.0,85.9,2025-12-30
+Monroe Middle School,WEST,2021,11,Male,42,78.4,96.5,2025-12-30
+Monroe Middle School,NORTH,2021,11,Female,35,95.9,86.8,2025-12-30
+Monroe Middle School,EAST,2021,12,Male,45,77.0,91.1,2025-12-30
+Monroe Middle School,EAST,2021,12,Female,25,82.0,88.7,2025-12-30
+Adams Elementary,EAST,2021,K,Male,19,80.3,85.3,2025-12-30
+Adams Elementary,EAST,2021,K,Female,31,86.8,94.6,2025-12-30
+Adams Elementary,CENTRAL,2021,1,Male,17,70.8,94.4,2025-12-30
+Adams Elementary,WEST,2021,1,Female,15,86.1,88.4,2025-12-30
+Adams Elementary,CENTRAL,2021,2,Male,22,93.6,90.3,2025-12-30
+Adams Elementary,WEST,2021,2,Female,25,76.5,85.2,2025-12-30
+Adams Elementary,NORTH,2021,3,Male,32,71.6,88.4,2025-12-30
+Adams Elementary,SOUTH,2021,3,Female,23,80.7,95.2,2025-12-30
+Adams Elementary,WEST,2021,4,Male,31,77.2,88.2,2025-12-30
+Adams Elementary,CENTRAL,2021,4,Female,18,95.7,91.7,2025-12-30
+Adams Elementary,EAST,2021,5,Male,22,74.3,87.9,2025-12-30
+Adams Elementary,EAST,2021,5,Female,18,72.3,94.5,2025-12-30
+Adams Elementary,CENTRAL,2021,6,Male,27,95.1,85.7,2025-12-30
+Adams Elementary,CENTRAL,2021,6,Female,40,81.9,97.2,2025-12-30
+Adams Elementary,NORTH,2021,7,Male,22,71.3,89.7,2025-12-30
+Adams Elementary,SOUTH,2021,7,Female,34,77.5,87.3,2025-12-30
+Adams Elementary,WEST,2021,8,Male,36,70.0,90.1,2025-12-30
+Adams Elementary,WEST,2021,8,Female,33,77.7,97.5,2025-12-30
+Adams Elementary,WEST,2021,9,Male,40,96.0,86.5,2025-12-30
+Adams Elementary,SOUTH,2021,9,Female,26,87.1,85.5,2025-12-30
+Adams Elementary,WEST,2021,10,Male,28,79.8,97.4,2025-12-30
+Adams Elementary,EAST,2021,10,Female,43,65.9,89.8,2025-12-30
+Adams Elementary,NORTH,2021,11,Male,29,74.2,95.7,2025-12-30
+Adams Elementary,WEST,2021,11,Female,42,68.5,93.3,2025-12-30
+Adams Elementary,WEST,2021,12,Male,29,73.2,96.3,2025-12-30
+Adams Elementary,CENTRAL,2021,12,Female,29,61.5,89.0,2025-12-30
+Jackson High School,EAST,2021,K,Male,30,74.2,93.6,2025-12-30
+Jackson High School,WEST,2021,K,Female,16,78.4,92.9,2025-12-30
+Jackson High School,WEST,2021,1,Male,22,83.9,94.3,2025-12-30
+Jackson High School,EAST,2021,1,Female,23,78.9,87.0,2025-12-30
+Jackson High School,SOUTH,2021,2,Male,26,80.6,86.6,2025-12-30
+Jackson High School,NORTH,2021,2,Female,20,73.5,96.6,2025-12-30
+Jackson High School,EAST,2021,3,Male,22,82.6,88.9,2025-12-30
+Jackson High School,NORTH,2021,3,Female,26,91.8,86.1,2025-12-30
+Jackson High School,SOUTH,2021,4,Male,31,79.7,86.6,2025-12-30
+Jackson High School,CENTRAL,2021,4,Female,27,69.7,93.7,2025-12-30
+Jackson High School,SOUTH,2021,5,Male,35,73.9,93.7,2025-12-30
+Jackson High School,SOUTH,2021,5,Female,28,79.6,91.5,2025-12-30
+Jackson High School,WEST,2021,6,Male,32,72.2,95.5,2025-12-30
+Jackson High School,SOUTH,2021,6,Female,29,90.3,93.9,2025-12-30
+Jackson High School,WEST,2021,7,Male,33,64.4,97.9,2025-12-30
+Jackson High School,SOUTH,2021,7,Female,26,89.0,92.5,2025-12-30
+Jackson High School,WEST,2021,8,Male,26,73.6,88.1,2025-12-30
+Jackson High School,WEST,2021,8,Female,34,84.3,90.7,2025-12-30
+Jackson High School,SOUTH,2021,9,Male,39,87.9,92.2,2025-12-30
+Jackson High School,WEST,2021,9,Female,33,82.9,94.0,2025-12-30
+Jackson High School,WEST,2021,10,Male,26,84.8,96.2,2025-12-30
+Jackson High School,EAST,2021,10,Female,40,86.2,90.2,2025-12-30
+Jackson High School,WEST,2021,11,Male,32,68.2,93.6,2025-12-30
+Jackson High School,CENTRAL,2021,11,Female,27,90.1,85.1,2025-12-30
+Jackson High School,SOUTH,2021,12,Male,42,64.9,92.5,2025-12-30
+Jackson High School,WEST,2021,12,Female,36,85.7,92.0,2025-12-30
+Van Buren Middle School,EAST,2021,K,Male,29,68.5,96.6,2025-12-30
+Van Buren Middle School,EAST,2021,K,Female,34,64.8,92.3,2025-12-30
+Van Buren Middle School,NORTH,2021,1,Male,28,65.2,94.7,2025-12-30
+Van Buren Middle School,SOUTH,2021,1,Female,16,80.7,93.3,2025-12-30
+Van Buren Middle School,CENTRAL,2021,2,Male,20,72.5,91.3,2025-12-30
+Van Buren Middle School,NORTH,2021,2,Female,29,76.9,96.2,2025-12-30
+Van Buren Middle School,SOUTH,2021,3,Male,21,70.7,90.5,2025-12-30
+Van Buren Middle School,NORTH,2021,3,Female,29,88.0,86.4,2025-12-30
+Van Buren Middle School,NORTH,2021,4,Male,24,64.4,89.9,2025-12-30
+Van Buren Middle School,EAST,2021,4,Female,29,97.3,92.8,2025-12-30
+Van Buren Middle School,SOUTH,2021,5,Male,21,79.5,86.1,2025-12-30
+Van Buren Middle School,NORTH,2021,5,Female,18,89.7,85.6,2025-12-30
+Van Buren Middle School,EAST,2021,6,Male,32,64.1,91.9,2025-12-30
+Van Buren Middle School,EAST,2021,6,Female,27,83.2,88.2,2025-12-30
+Van Buren Middle School,EAST,2021,7,Male,29,97.8,91.0,2025-12-30
+Van Buren Middle School,NORTH,2021,7,Female,21,81.8,90.1,2025-12-30
+Van Buren Middle School,SOUTH,2021,8,Male,37,75.9,92.7,2025-12-30
+Van Buren Middle School,EAST,2021,8,Female,32,97.9,94.3,2025-12-30
+Van Buren Middle School,SOUTH,2021,9,Male,41,90.3,86.6,2025-12-30
+Van Buren Middle School,WEST,2021,9,Female,38,77.8,85.9,2025-12-30
+Van Buren Middle School,EAST,2021,10,Male,37,75.1,92.7,2025-12-30
+Van Buren Middle School,EAST,2021,10,Female,35,67.6,89.4,2025-12-30
+Van Buren Middle School,NORTH,2021,11,Male,27,87.3,94.3,2025-12-30
+Van Buren Middle School,NORTH,2021,11,Female,31,70.7,91.4,2025-12-30
+Van Buren Middle School,CENTRAL,2021,12,Male,39,83.2,87.7,2025-12-30
+Van Buren Middle School,CENTRAL,2021,12,Female,36,69.6,92.9,2025-12-30
+Lincoln Elementary,SOUTH,2022,K,Male,16,86.3,93.8,2025-12-30
+Lincoln Elementary,SOUTH,2022,K,Female,16,71.4,97.7,2025-12-30
+Lincoln Elementary,EAST,2022,1,Male,27,91.1,93.6,2025-12-30
+Lincoln Elementary,NORTH,2022,1,Female,25,77.3,96.5,2025-12-30
+Lincoln Elementary,NORTH,2022,2,Male,29,88.8,97.6,2025-12-30
+Lincoln Elementary,SOUTH,2022,2,Female,22,76.1,92.3,2025-12-30
+Lincoln Elementary,NORTH,2022,3,Male,23,96.3,91.7,2025-12-30
+Lincoln Elementary,EAST,2022,3,Female,29,90.7,85.7,2025-12-30
+Lincoln Elementary,NORTH,2022,4,Male,25,93.9,97.3,2025-12-30
+Lincoln Elementary,NORTH,2022,4,Female,35,77.7,94.9,2025-12-30
+Lincoln Elementary,CENTRAL,2022,5,Male,20,84.0,92.0,2025-12-30
+Lincoln Elementary,WEST,2022,5,Female,26,92.4,98.0,2025-12-30
+Lincoln Elementary,CENTRAL,2022,6,Male,23,72.5,85.1,2025-12-30
+Lincoln Elementary,EAST,2022,6,Female,33,84.6,86.4,2025-12-30
+Lincoln Elementary,CENTRAL,2022,7,Male,32,65.7,88.4,2025-12-30
+Lincoln Elementary,WEST,2022,7,Female,37,74.1,93.5,2025-12-30
+Lincoln Elementary,NORTH,2022,8,Male,24,77.6,87.6,2025-12-30
+Lincoln Elementary,SOUTH,2022,8,Female,32,70.0,98.0,2025-12-30
+Lincoln Elementary,SOUTH,2022,9,Male,43,71.1,97.8,2025-12-30
+Lincoln Elementary,WEST,2022,9,Female,35,81.1,85.8,2025-12-30
+Lincoln Elementary,EAST,2022,10,Male,44,89.1,90.1,2025-12-30
+Lincoln Elementary,NORTH,2022,10,Female,26,78.8,92.6,2025-12-30
+Lincoln Elementary,EAST,2022,11,Male,28,71.0,93.4,2025-12-30
+Lincoln Elementary,CENTRAL,2022,11,Female,28,94.7,88.2,2025-12-30
+Lincoln Elementary,EAST,2022,12,Male,45,76.9,96.6,2025-12-30
+Lincoln Elementary,EAST,2022,12,Female,37,71.6,95.1,2025-12-30
+Washington High School,SOUTH,2022,K,Male,19,88.5,89.3,2025-12-30
+Washington High School,NORTH,2022,K,Female,22,75.0,90.1,2025-12-30
+Washington High School,WEST,2022,1,Male,21,75.5,91.7,2025-12-30
+Washington High School,WEST,2022,1,Female,25,92.5,88.7,2025-12-30
+Washington High School,EAST,2022,2,Male,28,65.3,94.6,2025-12-30
+Washington High School,EAST,2022,2,Female,29,96.8,85.2,2025-12-30
+Washington High School,WEST,2022,3,Male,16,75.5,89.6,2025-12-30
+Washington High School,WEST,2022,3,Female,27,79.0,89.8,2025-12-30
+Washington High School,NORTH,2022,4,Male,30,73.8,94.8,2025-12-30
+Washington High School,NORTH,2022,4,Female,33,74.7,95.9,2025-12-30
+Washington High School,CENTRAL,2022,5,Male,20,69.6,93.9,2025-12-30
+Washington High School,CENTRAL,2022,5,Female,21,88.0,86.9,2025-12-30
+Washington High School,CENTRAL,2022,6,Male,36,80.6,96.4,2025-12-30
+Washington High School,WEST,2022,6,Female,34,71.0,88.3,2025-12-30
+Washington High School,CENTRAL,2022,7,Male,26,64.8,91.0,2025-12-30
+Washington High School,CENTRAL,2022,7,Female,29,74.3,89.3,2025-12-30
+Washington High School,NORTH,2022,8,Male,33,62.0,85.7,2025-12-30
+Washington High School,CENTRAL,2022,8,Female,38,80.3,93.4,2025-12-30
+Washington High School,EAST,2022,9,Male,40,78.8,96.3,2025-12-30
+Washington High School,CENTRAL,2022,9,Female,39,80.7,92.3,2025-12-30
+Washington High School,NORTH,2022,10,Male,44,67.6,97.0,2025-12-30
+Washington High School,SOUTH,2022,10,Female,29,91.2,97.8,2025-12-30
+Washington High School,SOUTH,2022,11,Male,32,92.5,89.8,2025-12-30
+Washington High School,NORTH,2022,11,Female,40,80.0,96.4,2025-12-30
+Washington High School,NORTH,2022,12,Male,40,95.2,95.0,2025-12-30
+Washington High School,SOUTH,2022,12,Female,37,88.4,96.8,2025-12-30
+Roosevelt Middle School,EAST,2022,K,Male,33,82.3,86.3,2025-12-30
+Roosevelt Middle School,CENTRAL,2022,K,Female,21,77.3,85.3,2025-12-30
+Roosevelt Middle School,NORTH,2022,1,Male,21,90.6,93.5,2025-12-30
+Roosevelt Middle School,SOUTH,2022,1,Female,24,78.1,95.6,2025-12-30
+Roosevelt Middle School,SOUTH,2022,2,Male,19,68.4,88.6,2025-12-30
+Roosevelt Middle School,EAST,2022,2,Female,17,62.5,93.4,2025-12-30
+Roosevelt Middle School,NORTH,2022,3,Male,34,71.6,94.6,2025-12-30
+Roosevelt Middle School,NORTH,2022,3,Female,26,84.5,94.7,2025-12-30
+Roosevelt Middle School,EAST,2022,4,Male,27,89.8,86.1,2025-12-30
+Roosevelt Middle School,WEST,2022,4,Female,31,82.9,88.2,2025-12-30
+Roosevelt Middle School,NORTH,2022,5,Male,33,92.5,85.2,2025-12-30
+Roosevelt Middle School,WEST,2022,5,Female,18,70.8,91.3,2025-12-30
+Roosevelt Middle School,WEST,2022,6,Male,27,70.3,96.0,2025-12-30
+Roosevelt Middle School,SOUTH,2022,6,Female,25,63.7,88.1,2025-12-30
+Roosevelt Middle School,CENTRAL,2022,7,Male,35,90.5,92.2,2025-12-30
+Roosevelt Middle School,WEST,2022,7,Female,26,77.8,98.0,2025-12-30
+Roosevelt Middle School,CENTRAL,2022,8,Male,38,93.8,85.8,2025-12-30
+Roosevelt Middle School,SOUTH,2022,8,Female,40,66.0,89.8,2025-12-30
+Roosevelt Middle School,CENTRAL,2022,9,Male,39,70.6,90.5,2025-12-30
+Roosevelt Middle School,SOUTH,2022,9,Female,36,87.1,92.4,2025-12-30
+Roosevelt Middle School,SOUTH,2022,10,Male,30,68.8,85.2,2025-12-30
+Roosevelt Middle School,SOUTH,2022,10,Female,37,87.7,85.8,2025-12-30
+Roosevelt Middle School,WEST,2022,11,Male,43,83.9,95.6,2025-12-30
+Roosevelt Middle School,EAST,2022,11,Female,38,85.6,85.9,2025-12-30
+Roosevelt Middle School,EAST,2022,12,Male,25,75.2,85.8,2025-12-30
+Roosevelt Middle School,SOUTH,2022,12,Female,30,68.7,90.2,2025-12-30
+Jefferson Elementary,NORTH,2022,K,Male,23,71.5,86.7,2025-12-30
+Jefferson Elementary,NORTH,2022,K,Female,23,77.3,86.6,2025-12-30
+Jefferson Elementary,SOUTH,2022,1,Male,15,64.1,93.9,2025-12-30
+Jefferson Elementary,SOUTH,2022,1,Female,26,86.9,93.4,2025-12-30
+Jefferson Elementary,NORTH,2022,2,Male,34,91.2,91.4,2025-12-30
+Jefferson Elementary,CENTRAL,2022,2,Female,29,90.8,85.7,2025-12-30
+Jefferson Elementary,EAST,2022,3,Male,19,78.2,87.5,2025-12-30
+Jefferson Elementary,SOUTH,2022,3,Female,35,79.8,91.2,2025-12-30
+Jefferson Elementary,EAST,2022,4,Male,25,87.3,87.5,2025-12-30
+Jefferson Elementary,CENTRAL,2022,4,Female,25,93.9,97.8,2025-12-30
+Jefferson Elementary,CENTRAL,2022,5,Male,16,73.3,91.9,2025-12-30
+Jefferson Elementary,CENTRAL,2022,5,Female,21,93.6,88.7,2025-12-30
+Jefferson Elementary,WEST,2022,6,Male,21,84.9,92.6,2025-12-30
+Jefferson Elementary,WEST,2022,6,Female,39,73.0,89.2,2025-12-30
+Jefferson Elementary,WEST,2022,7,Male,21,85.4,96.3,2025-12-30
+Jefferson Elementary,CENTRAL,2022,7,Female,22,94.4,94.7,2025-12-30
+Jefferson Elementary,CENTRAL,2022,8,Male,39,81.7,87.2,2025-12-30
+Jefferson Elementary,CENTRAL,2022,8,Female,26,69.6,87.1,2025-12-30
+Jefferson Elementary,SOUTH,2022,9,Male,40,67.7,93.0,2025-12-30
+Jefferson Elementary,WEST,2022,9,Female,40,71.6,96.6,2025-12-30
+Jefferson Elementary,NORTH,2022,10,Male,31,94.2,91.3,2025-12-30
+Jefferson Elementary,WEST,2022,10,Female,43,68.9,95.3,2025-12-30
+Jefferson Elementary,NORTH,2022,11,Male,40,65.5,91.0,2025-12-30
+Jefferson Elementary,EAST,2022,11,Female,29,67.2,89.1,2025-12-30
+Jefferson Elementary,WEST,2022,12,Male,28,82.0,86.7,2025-12-30
+Jefferson Elementary,EAST,2022,12,Female,37,89.7,89.7,2025-12-30
+Madison High School,SOUTH,2022,K,Male,25,93.7,95.8,2025-12-30
+Madison High School,EAST,2022,K,Female,18,74.0,90.3,2025-12-30
+Madison High School,EAST,2022,1,Male,21,84.4,96.9,2025-12-30
+Madison High School,NORTH,2022,1,Female,15,91.0,89.6,2025-12-30
+Madison High School,EAST,2022,2,Male,23,84.3,90.1,2025-12-30
+Madison High School,NORTH,2022,2,Female,31,95.0,91.8,2025-12-30
+Madison High School,EAST,2022,3,Male,28,74.4,96.5,2025-12-30
+Madison High School,SOUTH,2022,3,Female,17,81.0,97.6,2025-12-30
+Madison High School,NORTH,2022,4,Male,21,95.1,91.4,2025-12-30
+Madison High School,EAST,2022,4,Female,19,68.2,87.5,2025-12-30
+Madison High School,WEST,2022,5,Male,20,70.5,85.4,2025-12-30
+Madison High School,EAST,2022,5,Female,20,65.7,93.7,2025-12-30
+Madison High School,WEST,2022,6,Male,30,67.0,87.9,2025-12-30
+Madison High School,NORTH,2022,6,Female,34,83.8,86.7,2025-12-30
+Madison High School,CENTRAL,2022,7,Male,21,85.4,97.5,2025-12-30
+Madison High School,SOUTH,2022,7,Female,38,73.5,85.4,2025-12-30
+Madison High School,SOUTH,2022,8,Male,38,88.9,90.2,2025-12-30
+Madison High School,NORTH,2022,8,Female,33,69.3,88.2,2025-12-30
+Madison High School,EAST,2022,9,Male,30,71.6,86.8,2025-12-30
+Madison High School,SOUTH,2022,9,Female,44,77.7,94.5,2025-12-30
+Madison High School,SOUTH,2022,10,Male,36,72.7,90.0,2025-12-30
+Madison High School,CENTRAL,2022,10,Female,40,80.6,95.8,2025-12-30
+Madison High School,NORTH,2022,11,Male,43,73.9,90.4,2025-12-30
+Madison High School,NORTH,2022,11,Female,39,88.6,97.0,2025-12-30
+Madison High School,EAST,2022,12,Male,35,86.7,90.3,2025-12-30
+Madison High School,NORTH,2022,12,Female,42,84.2,91.3,2025-12-30
+Monroe Middle School,SOUTH,2022,K,Male,24,87.1,94.5,2025-12-30
+Monroe Middle School,WEST,2022,K,Female,27,74.3,93.2,2025-12-30
+Monroe Middle School,WEST,2022,1,Male,24,89.6,94.2,2025-12-30
+Monroe Middle School,CENTRAL,2022,1,Female,23,64.7,97.8,2025-12-30
+Monroe Middle School,SOUTH,2022,2,Male,15,82.3,85.2,2025-12-30
+Monroe Middle School,CENTRAL,2022,2,Female,28,72.2,92.2,2025-12-30
+Monroe Middle School,WEST,2022,3,Male,32,80.4,94.6,2025-12-30
+Monroe Middle School,EAST,2022,3,Female,21,78.4,96.7,2025-12-30
+Monroe Middle School,CENTRAL,2022,4,Male,17,66.5,94.5,2025-12-30
+Monroe Middle School,NORTH,2022,4,Female,29,83.3,91.6,2025-12-30
+Monroe Middle School,NORTH,2022,5,Male,34,90.1,97.7,2025-12-30
+Monroe Middle School,CENTRAL,2022,5,Female,23,85.4,85.5,2025-12-30
+Monroe Middle School,CENTRAL,2022,6,Male,37,75.6,87.5,2025-12-30
+Monroe Middle School,CENTRAL,2022,6,Female,34,74.5,95.7,2025-12-30
+Monroe Middle School,CENTRAL,2022,7,Male,24,77.5,95.6,2025-12-30
+Monroe Middle School,CENTRAL,2022,7,Female,22,93.8,92.9,2025-12-30
+Monroe Middle School,NORTH,2022,8,Male,32,79.8,96.0,2025-12-30
+Monroe Middle School,SOUTH,2022,8,Female,35,88.1,85.7,2025-12-30
+Monroe Middle School,SOUTH,2022,9,Male,43,75.2,97.4,2025-12-30
+Monroe Middle School,NORTH,2022,9,Female,29,81.5,96.2,2025-12-30
+Monroe Middle School,WEST,2022,10,Male,45,88.4,86.5,2025-12-30
+Monroe Middle School,CENTRAL,2022,10,Female,42,87.9,86.3,2025-12-30
+Monroe Middle School,WEST,2022,11,Male,42,75.8,87.4,2025-12-30
+Monroe Middle School,EAST,2022,11,Female,41,81.1,93.8,2025-12-30
+Monroe Middle School,EAST,2022,12,Male,34,90.3,94.7,2025-12-30
+Monroe Middle School,EAST,2022,12,Female,30,77.5,94.3,2025-12-30
+Adams Elementary,CENTRAL,2022,K,Male,17,82.0,94.9,2025-12-30
+Adams Elementary,NORTH,2022,K,Female,21,73.1,94.2,2025-12-30
+Adams Elementary,EAST,2022,1,Male,24,97.0,87.5,2025-12-30
+Adams Elementary,CENTRAL,2022,1,Female,19,75.0,95.6,2025-12-30
+Adams Elementary,NORTH,2022,2,Male,20,89.9,94.3,2025-12-30
+Adams Elementary,EAST,2022,2,Female,24,73.4,95.1,2025-12-30
+Adams Elementary,SOUTH,2022,3,Male,34,64.3,95.7,2025-12-30
+Adams Elementary,NORTH,2022,3,Female,34,94.9,92.9,2025-12-30
+Adams Elementary,NORTH,2022,4,Male,16,64.9,85.5,2025-12-30
+Adams Elementary,WEST,2022,4,Female,33,84.6,96.7,2025-12-30
+Adams Elementary,SOUTH,2022,5,Male,16,80.6,86.8,2025-12-30
+Adams Elementary,CENTRAL,2022,5,Female,17,64.7,85.5,2025-12-30
+Adams Elementary,EAST,2022,6,Male,26,73.3,87.1,2025-12-30
+Adams Elementary,NORTH,2022,6,Female,40,85.8,91.4,2025-12-30
+Adams Elementary,SOUTH,2022,7,Male,34,84.2,93.8,2025-12-30
+Adams Elementary,EAST,2022,7,Female,21,79.7,92.3,2025-12-30
+Adams Elementary,CENTRAL,2022,8,Male,25,82.1,95.8,2025-12-30
+Adams Elementary,NORTH,2022,8,Female,26,77.4,87.0,2025-12-30
+Adams Elementary,SOUTH,2022,9,Male,25,83.6,88.9,2025-12-30
+Adams Elementary,SOUTH,2022,9,Female,29,67.5,94.6,2025-12-30
+Adams Elementary,CENTRAL,2022,10,Male,27,90.6,85.4,2025-12-30
+Adams Elementary,NORTH,2022,10,Female,40,68.9,87.2,2025-12-30
+Adams Elementary,SOUTH,2022,11,Male,42,81.9,88.2,2025-12-30
+Adams Elementary,CENTRAL,2022,11,Female,39,70.7,96.8,2025-12-30
+Adams Elementary,WEST,2022,12,Male,36,89.0,95.0,2025-12-30
+Adams Elementary,NORTH,2022,12,Female,42,78.7,95.4,2025-12-30
+Jackson High School,WEST,2022,K,Male,26,85.8,93.5,2025-12-30
+Jackson High School,CENTRAL,2022,K,Female,21,68.3,95.1,2025-12-30
+Jackson High School,EAST,2022,1,Male,29,66.6,88.4,2025-12-30
+Jackson High School,NORTH,2022,1,Female,28,72.7,93.1,2025-12-30
+Jackson High School,EAST,2022,2,Male,30,93.4,86.1,2025-12-30
+Jackson High School,CENTRAL,2022,2,Female,15,81.1,90.7,2025-12-30
+Jackson High School,CENTRAL,2022,3,Male,28,62.1,88.4,2025-12-30
+Jackson High School,EAST,2022,3,Female,18,97.2,86.7,2025-12-30
+Jackson High School,WEST,2022,4,Male,32,70.9,91.6,2025-12-30
+Jackson High School,SOUTH,2022,4,Female,21,76.8,87.4,2025-12-30
+Jackson High School,SOUTH,2022,5,Male,32,82.6,91.5,2025-12-30
+Jackson High School,CENTRAL,2022,5,Female,15,87.0,91.0,2025-12-30
+Jackson High School,NORTH,2022,6,Male,39,78.6,97.4,2025-12-30
+Jackson High School,SOUTH,2022,6,Female,33,84.9,87.3,2025-12-30
+Jackson High School,EAST,2022,7,Male,29,71.5,93.8,2025-12-30
+Jackson High School,EAST,2022,7,Female,39,87.4,88.7,2025-12-30
+Jackson High School,SOUTH,2022,8,Male,24,92.6,89.4,2025-12-30
+Jackson High School,SOUTH,2022,8,Female,23,86.3,90.2,2025-12-30
+Jackson High School,NORTH,2022,9,Male,33,94.4,85.1,2025-12-30
+Jackson High School,SOUTH,2022,9,Female,35,70.8,95.4,2025-12-30
+Jackson High School,CENTRAL,2022,10,Male,41,90.7,93.9,2025-12-30
+Jackson High School,EAST,2022,10,Female,44,96.8,86.8,2025-12-30
+Jackson High School,CENTRAL,2022,11,Male,35,78.9,88.9,2025-12-30
+Jackson High School,WEST,2022,11,Female,45,90.4,92.0,2025-12-30
+Jackson High School,WEST,2022,12,Male,37,77.3,97.5,2025-12-30
+Jackson High School,EAST,2022,12,Female,26,87.8,96.0,2025-12-30
+Van Buren Middle School,WEST,2022,K,Male,17,62.2,90.4,2025-12-30
+Van Buren Middle School,SOUTH,2022,K,Female,22,94.6,93.2,2025-12-30
+Van Buren Middle School,NORTH,2022,1,Male,34,95.0,94.4,2025-12-30
+Van Buren Middle School,NORTH,2022,1,Female,21,69.2,95.3,2025-12-30
+Van Buren Middle School,CENTRAL,2022,2,Male,32,83.4,95.7,2025-12-30
+Van Buren Middle School,SOUTH,2022,2,Female,19,97.5,91.5,2025-12-30
+Van Buren Middle School,EAST,2022,3,Male,23,91.6,86.7,2025-12-30
+Van Buren Middle School,NORTH,2022,3,Female,19,63.7,92.4,2025-12-30
+Van Buren Middle School,NORTH,2022,4,Male,32,69.0,97.2,2025-12-30
+Van Buren Middle School,EAST,2022,4,Female,24,67.3,89.3,2025-12-30
+Van Buren Middle School,WEST,2022,5,Male,20,75.6,90.3,2025-12-30
+Van Buren Middle School,WEST,2022,5,Female,26,67.2,96.2,2025-12-30
+Van Buren Middle School,SOUTH,2022,6,Male,40,74.6,89.5,2025-12-30
+Van Buren Middle School,EAST,2022,6,Female,37,84.8,91.7,2025-12-30
+Van Buren Middle School,NORTH,2022,7,Male,38,74.0,95.5,2025-12-30
+Van Buren Middle School,SOUTH,2022,7,Female,24,71.7,97.8,2025-12-30
+Van Buren Middle School,CENTRAL,2022,8,Male,27,79.1,94.5,2025-12-30
+Van Buren Middle School,WEST,2022,8,Female,35,71.3,97.0,2025-12-30
+Van Buren Middle School,WEST,2022,9,Male,34,70.6,85.5,2025-12-30
+Van Buren Middle School,SOUTH,2022,9,Female,30,70.4,93.7,2025-12-30
+Van Buren Middle School,EAST,2022,10,Male,30,77.0,93.0,2025-12-30
+Van Buren Middle School,CENTRAL,2022,10,Female,28,89.0,89.9,2025-12-30
+Van Buren Middle School,NORTH,2022,11,Male,35,71.5,93.9,2025-12-30
+Van Buren Middle School,SOUTH,2022,11,Female,42,76.1,97.7,2025-12-30
+Van Buren Middle School,CENTRAL,2022,12,Male,31,83.1,91.0,2025-12-30
+Van Buren Middle School,SOUTH,2022,12,Female,40,97.3,85.9,2025-12-30
+Lincoln Elementary,WEST,2023,K,Male,18,72.6,89.9,2025-12-30
+Lincoln Elementary,WEST,2023,K,Female,18,74.2,92.3,2025-12-30
+Lincoln Elementary,EAST,2023,1,Male,20,95.7,87.6,2025-12-30
+Lincoln Elementary,WEST,2023,1,Female,31,80.4,89.6,2025-12-30
+Lincoln Elementary,NORTH,2023,2,Male,23,71.0,95.8,2025-12-30
+Lincoln Elementary,CENTRAL,2023,2,Female,33,85.1,94.3,2025-12-30
+Lincoln Elementary,WEST,2023,3,Male,23,83.1,93.1,2025-12-30
+Lincoln Elementary,WEST,2023,3,Female,21,78.2,91.8,2025-12-30
+Lincoln Elementary,EAST,2023,4,Male,33,71.9,96.4,2025-12-30
+Lincoln Elementary,NORTH,2023,4,Female,22,76.0,94.9,2025-12-30
+Lincoln Elementary,WEST,2023,5,Male,31,69.2,91.0,2025-12-30
+Lincoln Elementary,WEST,2023,5,Female,30,83.6,93.6,2025-12-30
+Lincoln Elementary,SOUTH,2023,6,Male,20,94.8,93.7,2025-12-30
+Lincoln Elementary,EAST,2023,6,Female,29,93.1,95.8,2025-12-30
+Lincoln Elementary,CENTRAL,2023,7,Male,40,89.1,88.3,2025-12-30
+Lincoln Elementary,SOUTH,2023,7,Female,37,73.5,90.5,2025-12-30
+Lincoln Elementary,CENTRAL,2023,8,Male,35,78.8,85.8,2025-12-30
+Lincoln Elementary,NORTH,2023,8,Female,31,69.1,93.0,2025-12-30
+Lincoln Elementary,SOUTH,2023,9,Male,28,93.0,87.2,2025-12-30
+Lincoln Elementary,NORTH,2023,9,Female,44,92.4,94.0,2025-12-30
+Lincoln Elementary,WEST,2023,10,Male,30,71.8,87.8,2025-12-30
+Lincoln Elementary,CENTRAL,2023,10,Female,41,69.0,95.3,2025-12-30
+Lincoln Elementary,CENTRAL,2023,11,Male,35,96.9,91.4,2025-12-30
+Lincoln Elementary,WEST,2023,11,Female,27,87.4,96.9,2025-12-30
+Lincoln Elementary,EAST,2023,12,Male,28,69.4,97.8,2025-12-30
+Lincoln Elementary,SOUTH,2023,12,Female,44,69.8,87.8,2025-12-30
+Washington High School,NORTH,2023,K,Male,29,83.7,89.6,2025-12-30
+Washington High School,SOUTH,2023,K,Female,31,96.2,92.7,2025-12-30
+Washington High School,SOUTH,2023,1,Male,26,70.4,92.4,2025-12-30
+Washington High School,EAST,2023,1,Female,21,87.6,92.6,2025-12-30
+Washington High School,EAST,2023,2,Male,18,74.8,94.4,2025-12-30
+Washington High School,CENTRAL,2023,2,Female,26,84.2,85.5,2025-12-30
+Washington High School,NORTH,2023,3,Male,19,97.3,97.1,2025-12-30
+Washington High School,SOUTH,2023,3,Female,20,79.8,94.1,2025-12-30
+Washington High School,EAST,2023,4,Male,22,93.9,89.5,2025-12-30
+Washington High School,CENTRAL,2023,4,Female,35,93.9,96.7,2025-12-30
+Washington High School,EAST,2023,5,Male,30,86.1,93.0,2025-12-30
+Washington High School,CENTRAL,2023,5,Female,34,68.3,87.1,2025-12-30
+Washington High School,SOUTH,2023,6,Male,36,90.1,95.4,2025-12-30
+Washington High School,EAST,2023,6,Female,33,90.1,88.0,2025-12-30
+Washington High School,SOUTH,2023,7,Male,24,87.7,85.4,2025-12-30
+Washington High School,EAST,2023,7,Female,38,82.6,85.9,2025-12-30
+Washington High School,NORTH,2023,8,Male,38,70.1,87.7,2025-12-30
+Washington High School,NORTH,2023,8,Female,33,71.8,93.8,2025-12-30
+Washington High School,NORTH,2023,9,Male,34,67.5,92.5,2025-12-30
+Washington High School,NORTH,2023,9,Female,33,74.8,88.2,2025-12-30
+Washington High School,NORTH,2023,10,Male,35,77.5,92.0,2025-12-30
+Washington High School,EAST,2023,10,Female,43,81.8,87.0,2025-12-30
+Washington High School,WEST,2023,11,Male,27,85.1,95.5,2025-12-30
+Washington High School,EAST,2023,11,Female,42,92.5,95.0,2025-12-30
+Washington High School,EAST,2023,12,Male,41,73.8,90.8,2025-12-30
+Washington High School,CENTRAL,2023,12,Female,40,89.2,87.6,2025-12-30
+Roosevelt Middle School,WEST,2023,K,Male,32,71.6,85.1,2025-12-30
+Roosevelt Middle School,CENTRAL,2023,K,Female,25,91.6,94.3,2025-12-30
+Roosevelt Middle School,WEST,2023,1,Male,26,76.3,95.8,2025-12-30
+Roosevelt Middle School,NORTH,2023,1,Female,33,95.5,96.7,2025-12-30
+Roosevelt Middle School,EAST,2023,2,Male,27,96.1,96.3,2025-12-30
+Roosevelt Middle School,EAST,2023,2,Female,22,93.3,91.4,2025-12-30
+Roosevelt Middle School,WEST,2023,3,Male,24,73.2,93.6,2025-12-30
+Roosevelt Middle School,SOUTH,2023,3,Female,18,83.5,87.5,2025-12-30
+Roosevelt Middle School,EAST,2023,4,Male,26,77.4,92.1,2025-12-30
+Roosevelt Middle School,WEST,2023,4,Female,20,70.8,97.7,2025-12-30
+Roosevelt Middle School,EAST,2023,5,Male,16,89.0,97.8,2025-12-30
+Roosevelt Middle School,WEST,2023,5,Female,33,73.4,94.5,2025-12-30
+Roosevelt Middle School,NORTH,2023,6,Male,34,87.5,89.7,2025-12-30
+Roosevelt Middle School,WEST,2023,6,Female,35,72.7,90.1,2025-12-30
+Roosevelt Middle School,NORTH,2023,7,Male,29,79.4,95.1,2025-12-30
+Roosevelt Middle School,WEST,2023,7,Female,27,95.1,85.0,2025-12-30
+Roosevelt Middle School,WEST,2023,8,Male,21,73.8,95.2,2025-12-30
+Roosevelt Middle School,CENTRAL,2023,8,Female,30,68.7,97.8,2025-12-30
+Roosevelt Middle School,EAST,2023,9,Male,36,86.9,94.0,2025-12-30
+Roosevelt Middle School,SOUTH,2023,9,Female,35,80.1,91.8,2025-12-30
+Roosevelt Middle School,NORTH,2023,10,Male,44,78.1,88.4,2025-12-30
+Roosevelt Middle School,EAST,2023,10,Female,26,67.7,94.1,2025-12-30
+Roosevelt Middle School,CENTRAL,2023,11,Male,39,92.0,95.5,2025-12-30
+Roosevelt Middle School,NORTH,2023,11,Female,25,96.0,85.2,2025-12-30
+Roosevelt Middle School,CENTRAL,2023,12,Male,35,85.6,88.6,2025-12-30
+Roosevelt Middle School,CENTRAL,2023,12,Female,32,83.8,96.4,2025-12-30
+Jefferson Elementary,CENTRAL,2023,K,Male,19,90.5,96.8,2025-12-30
+Jefferson Elementary,SOUTH,2023,K,Female,21,75.6,88.1,2025-12-30
+Jefferson Elementary,EAST,2023,1,Male,29,80.2,91.6,2025-12-30
+Jefferson Elementary,WEST,2023,1,Female,28,92.7,96.0,2025-12-30
+Jefferson Elementary,CENTRAL,2023,2,Male,20,80.0,85.3,2025-12-30
+Jefferson Elementary,EAST,2023,2,Female,29,80.6,94.6,2025-12-30
+Jefferson Elementary,CENTRAL,2023,3,Male,27,86.5,97.8,2025-12-30
+Jefferson Elementary,WEST,2023,3,Female,25,90.9,95.2,2025-12-30
+Jefferson Elementary,NORTH,2023,4,Male,30,65.9,86.4,2025-12-30
+Jefferson Elementary,WEST,2023,4,Female,27,76.7,95.5,2025-12-30
+Jefferson Elementary,NORTH,2023,5,Male,17,69.7,91.2,2025-12-30
+Jefferson Elementary,SOUTH,2023,5,Female,24,96.0,88.5,2025-12-30
+Jefferson Elementary,CENTRAL,2023,6,Male,32,93.2,91.8,2025-12-30
+Jefferson Elementary,WEST,2023,6,Female,38,80.0,97.3,2025-12-30
+Jefferson Elementary,EAST,2023,7,Male,40,90.9,87.6,2025-12-30
+Jefferson Elementary,CENTRAL,2023,7,Female,31,93.4,90.7,2025-12-30
+Jefferson Elementary,EAST,2023,8,Male,36,78.6,95.6,2025-12-30
+Jefferson Elementary,NORTH,2023,8,Female,40,75.2,94.5,2025-12-30
+Jefferson Elementary,NORTH,2023,9,Male,31,72.3,86.5,2025-12-30
+Jefferson Elementary,SOUTH,2023,9,Female,38,88.0,95.8,2025-12-30
+Jefferson Elementary,SOUTH,2023,10,Male,36,74.9,96.9,2025-12-30
+Jefferson Elementary,CENTRAL,2023,10,Female,31,64.0,97.4,2025-12-30
+Jefferson Elementary,EAST,2023,11,Male,26,96.0,92.3,2025-12-30
+Jefferson Elementary,NORTH,2023,11,Female,35,75.4,90.1,2025-12-30
+Jefferson Elementary,EAST,2023,12,Male,38,75.3,95.7,2025-12-30
+Jefferson Elementary,NORTH,2023,12,Female,44,87.2,97.7,2025-12-30
+Madison High School,WEST,2023,K,Male,28,94.5,88.4,2025-12-30
+Madison High School,NORTH,2023,K,Female,30,84.5,92.1,2025-12-30
+Madison High School,NORTH,2023,1,Male,22,74.6,97.1,2025-12-30
+Madison High School,WEST,2023,1,Female,22,75.1,85.9,2025-12-30
+Madison High School,EAST,2023,2,Male,30,78.4,88.9,2025-12-30
+Madison High School,EAST,2023,2,Female,26,66.6,92.0,2025-12-30
+Madison High School,SOUTH,2023,3,Male,30,79.4,85.3,2025-12-30
+Madison High School,WEST,2023,3,Female,23,77.3,90.1,2025-12-30
+Madison High School,NORTH,2023,4,Male,17,97.2,94.1,2025-12-30
+Madison High School,EAST,2023,4,Female,23,91.3,89.2,2025-12-30
+Madison High School,EAST,2023,5,Male,16,72.0,88.8,2025-12-30
+Madison High School,NORTH,2023,5,Female,30,80.2,91.2,2025-12-30
+Madison High School,NORTH,2023,6,Male,25,81.8,90.3,2025-12-30
+Madison High School,CENTRAL,2023,6,Female,32,66.6,88.5,2025-12-30
+Madison High School,CENTRAL,2023,7,Male,26,66.4,92.7,2025-12-30
+Madison High School,CENTRAL,2023,7,Female,21,85.4,89.3,2025-12-30
+Madison High School,NORTH,2023,8,Male,37,79.2,86.4,2025-12-30
+Madison High School,EAST,2023,8,Female,20,78.6,95.2,2025-12-30
+Madison High School,CENTRAL,2023,9,Male,26,78.7,94.2,2025-12-30
+Madison High School,CENTRAL,2023,9,Female,36,78.9,94.4,2025-12-30
+Madison High School,SOUTH,2023,10,Male,30,78.9,93.4,2025-12-30
+Madison High School,EAST,2023,10,Female,37,90.8,95.4,2025-12-30
+Madison High School,CENTRAL,2023,11,Male,35,94.5,90.2,2025-12-30
+Madison High School,WEST,2023,11,Female,42,74.9,95.8,2025-12-30
+Madison High School,SOUTH,2023,12,Male,40,86.2,87.0,2025-12-30
+Madison High School,EAST,2023,12,Female,40,97.6,89.8,2025-12-30
+Monroe Middle School,EAST,2023,K,Male,15,84.9,90.2,2025-12-30
+Monroe Middle School,SOUTH,2023,K,Female,32,65.3,95.2,2025-12-30
+Monroe Middle School,CENTRAL,2023,1,Male,26,75.6,85.1,2025-12-30
+Monroe Middle School,CENTRAL,2023,1,Female,28,80.9,86.3,2025-12-30
+Monroe Middle School,EAST,2023,2,Male,33,67.2,86.0,2025-12-30
+Monroe Middle School,SOUTH,2023,2,Female,33,75.1,86.3,2025-12-30
+Monroe Middle School,EAST,2023,3,Male,16,74.3,95.2,2025-12-30
+Monroe Middle School,CENTRAL,2023,3,Female,34,80.7,90.6,2025-12-30
+Monroe Middle School,CENTRAL,2023,4,Male,16,85.7,88.8,2025-12-30
+Monroe Middle School,WEST,2023,4,Female,20,91.9,94.3,2025-12-30
+Monroe Middle School,EAST,2023,5,Male,29,66.1,86.6,2025-12-30
+Monroe Middle School,EAST,2023,5,Female,25,90.8,93.9,2025-12-30
+Monroe Middle School,WEST,2023,6,Male,30,85.7,87.8,2025-12-30
+Monroe Middle School,WEST,2023,6,Female,30,84.9,87.2,2025-12-30
+Monroe Middle School,WEST,2023,7,Male,33,67.1,93.4,2025-12-30
+Monroe Middle School,CENTRAL,2023,7,Female,24,87.0,86.3,2025-12-30
+Monroe Middle School,NORTH,2023,8,Male,25,67.6,95.8,2025-12-30
+Monroe Middle School,EAST,2023,8,Female,23,72.0,91.7,2025-12-30
+Monroe Middle School,NORTH,2023,9,Male,32,87.1,92.0,2025-12-30
+Monroe Middle School,SOUTH,2023,9,Female,29,72.2,86.2,2025-12-30
+Monroe Middle School,CENTRAL,2023,10,Male,30,84.5,87.7,2025-12-30
+Monroe Middle School,CENTRAL,2023,10,Female,42,80.0,94.4,2025-12-30
+Monroe Middle School,NORTH,2023,11,Male,35,85.8,89.3,2025-12-30
+Monroe Middle School,EAST,2023,11,Female,42,88.5,90.5,2025-12-30
+Monroe Middle School,EAST,2023,12,Male,30,87.8,88.4,2025-12-30
+Monroe Middle School,WEST,2023,12,Female,27,69.5,94.7,2025-12-30
+Adams Elementary,NORTH,2023,K,Male,33,77.9,93.4,2025-12-30
+Adams Elementary,CENTRAL,2023,K,Female,22,72.5,89.5,2025-12-30
+Adams Elementary,EAST,2023,1,Male,23,72.2,88.5,2025-12-30
+Adams Elementary,WEST,2023,1,Female,32,96.6,90.5,2025-12-30
+Adams Elementary,CENTRAL,2023,2,Male,25,72.7,86.3,2025-12-30
+Adams Elementary,EAST,2023,2,Female,35,77.2,95.0,2025-12-30
+Adams Elementary,NORTH,2023,3,Male,25,76.7,91.2,2025-12-30
+Adams Elementary,EAST,2023,3,Female,35,92.1,88.2,2025-12-30
+Adams Elementary,CENTRAL,2023,4,Male,26,87.6,93.2,2025-12-30
+Adams Elementary,NORTH,2023,4,Female,22,89.0,92.5,2025-12-30
+Adams Elementary,SOUTH,2023,5,Male,28,84.6,97.6,2025-12-30
+Adams Elementary,EAST,2023,5,Female,25,73.0,87.4,2025-12-30
+Adams Elementary,CENTRAL,2023,6,Male,28,73.4,95.9,2025-12-30
+Adams Elementary,CENTRAL,2023,6,Female,22,78.0,97.5,2025-12-30
+Adams Elementary,EAST,2023,7,Male,31,80.1,89.5,2025-12-30
+Adams Elementary,EAST,2023,7,Female,33,73.5,91.5,2025-12-30
+Adams Elementary,EAST,2023,8,Male,32,75.3,90.1,2025-12-30
+Adams Elementary,SOUTH,2023,8,Female,27,87.4,94.0,2025-12-30
+Adams Elementary,WEST,2023,9,Male,40,71.6,93.6,2025-12-30
+Adams Elementary,NORTH,2023,9,Female,43,81.5,91.4,2025-12-30
+Adams Elementary,EAST,2023,10,Male,26,80.5,86.2,2025-12-30
+Adams Elementary,CENTRAL,2023,10,Female,39,88.9,89.4,2025-12-30
+Adams Elementary,CENTRAL,2023,11,Male,29,76.1,94.5,2025-12-30
+Adams Elementary,EAST,2023,11,Female,28,70.8,85.7,2025-12-30
+Adams Elementary,SOUTH,2023,12,Male,35,77.4,91.7,2025-12-30
+Adams Elementary,WEST,2023,12,Female,26,78.0,96.6,2025-12-30
+Jackson High School,WEST,2023,K,Male,25,78.4,96.1,2025-12-30
+Jackson High School,CENTRAL,2023,K,Female,21,76.0,90.1,2025-12-30
+Jackson High School,CENTRAL,2023,1,Male,23,89.5,97.6,2025-12-30
+Jackson High School,NORTH,2023,1,Female,28,75.1,91.6,2025-12-30
+Jackson High School,CENTRAL,2023,2,Male,33,77.7,87.3,2025-12-30
+Jackson High School,NORTH,2023,2,Female,21,75.8,85.1,2025-12-30
+Jackson High School,EAST,2023,3,Male,23,82.5,95.0,2025-12-30
+Jackson High School,CENTRAL,2023,3,Female,27,75.1,89.9,2025-12-30
+Jackson High School,NORTH,2023,4,Male,28,62.5,93.7,2025-12-30
+Jackson High School,WEST,2023,4,Female,25,72.3,88.5,2025-12-30
+Jackson High School,EAST,2023,5,Male,20,78.7,86.4,2025-12-30
+Jackson High School,CENTRAL,2023,5,Female,30,69.8,97.0,2025-12-30
+Jackson High School,EAST,2023,6,Male,29,91.7,92.7,2025-12-30
+Jackson High School,SOUTH,2023,6,Female,30,74.5,85.2,2025-12-30
+Jackson High School,EAST,2023,7,Male,25,82.8,85.0,2025-12-30
+Jackson High School,EAST,2023,7,Female,26,77.8,97.9,2025-12-30
+Jackson High School,SOUTH,2023,8,Male,27,94.4,85.2,2025-12-30
+Jackson High School,CENTRAL,2023,8,Female,23,77.3,85.7,2025-12-30
+Jackson High School,CENTRAL,2023,9,Male,27,88.9,93.5,2025-12-30
+Jackson High School,CENTRAL,2023,9,Female,38,90.2,92.8,2025-12-30
+Jackson High School,NORTH,2023,10,Male,37,81.3,94.2,2025-12-30
+Jackson High School,WEST,2023,10,Female,38,70.9,89.9,2025-12-30
+Jackson High School,WEST,2023,11,Male,45,98.1,91.6,2025-12-30
+Jackson High School,NORTH,2023,11,Female,39,77.1,97.1,2025-12-30
+Jackson High School,SOUTH,2023,12,Male,36,84.3,93.9,2025-12-30
+Jackson High School,SOUTH,2023,12,Female,38,71.9,90.2,2025-12-30
+Van Buren Middle School,NORTH,2023,K,Male,20,77.8,91.6,2025-12-30
+Van Buren Middle School,NORTH,2023,K,Female,24,83.3,97.0,2025-12-30
+Van Buren Middle School,CENTRAL,2023,1,Male,19,74.1,95.3,2025-12-30
+Van Buren Middle School,CENTRAL,2023,1,Female,25,86.6,86.8,2025-12-30
+Van Buren Middle School,NORTH,2023,2,Male,19,71.2,90.6,2025-12-30
+Van Buren Middle School,CENTRAL,2023,2,Female,35,71.4,97.5,2025-12-30
+Van Buren Middle School,WEST,2023,3,Male,26,65.7,85.1,2025-12-30
+Van Buren Middle School,CENTRAL,2023,3,Female,27,78.6,93.6,2025-12-30
+Van Buren Middle School,EAST,2023,4,Male,22,87.3,86.8,2025-12-30
+Van Buren Middle School,WEST,2023,4,Female,18,77.0,95.6,2025-12-30
+Van Buren Middle School,CENTRAL,2023,5,Male,33,87.6,90.7,2025-12-30
+Van Buren Middle School,SOUTH,2023,5,Female,34,77.5,94.7,2025-12-30
+Van Buren Middle School,EAST,2023,6,Male,28,88.9,96.1,2025-12-30
+Van Buren Middle School,SOUTH,2023,6,Female,38,81.7,96.9,2025-12-30
+Van Buren Middle School,SOUTH,2023,7,Male,30,70.1,90.7,2025-12-30
+Van Buren Middle School,NORTH,2023,7,Female,32,82.7,98.0,2025-12-30
+Van Buren Middle School,CENTRAL,2023,8,Male,40,98.9,86.8,2025-12-30
+Van Buren Middle School,EAST,2023,8,Female,27,97.5,96.4,2025-12-30
+Van Buren Middle School,WEST,2023,9,Male,45,80.7,89.2,2025-12-30
+Van Buren Middle School,NORTH,2023,9,Female,42,97.6,96.1,2025-12-30
+Van Buren Middle School,NORTH,2023,10,Male,29,91.7,90.0,2025-12-30
+Van Buren Middle School,NORTH,2023,10,Female,29,92.8,97.5,2025-12-30
+Van Buren Middle School,SOUTH,2023,11,Male,31,89.3,87.3,2025-12-30
+Van Buren Middle School,SOUTH,2023,11,Female,41,86.5,95.0,2025-12-30
+Van Buren Middle School,CENTRAL,2023,12,Male,35,66.4,96.0,2025-12-30
+Van Buren Middle School,CENTRAL,2023,12,Female,29,97.1,88.1,2025-12-30
+Lincoln Elementary,CENTRAL,2024,K,Male,27,85.3,89.3,2025-12-30
+Lincoln Elementary,NORTH,2024,K,Female,30,77.3,94.0,2025-12-30
+Lincoln Elementary,EAST,2024,1,Male,35,97.3,96.7,2025-12-30
+Lincoln Elementary,NORTH,2024,1,Female,20,78.1,85.2,2025-12-30
+Lincoln Elementary,SOUTH,2024,2,Male,27,78.4,88.5,2025-12-30
+Lincoln Elementary,CENTRAL,2024,2,Female,33,88.8,90.6,2025-12-30
+Lincoln Elementary,NORTH,2024,3,Male,30,93.3,95.2,2025-12-30
+Lincoln Elementary,WEST,2024,3,Female,23,94.4,85.5,2025-12-30
+Lincoln Elementary,NORTH,2024,4,Male,23,83.4,94.4,2025-12-30
+Lincoln Elementary,WEST,2024,4,Female,31,96.1,88.6,2025-12-30
+Lincoln Elementary,CENTRAL,2024,5,Male,28,83.3,94.7,2025-12-30
+Lincoln Elementary,WEST,2024,5,Female,16,66.1,95.1,2025-12-30
+Lincoln Elementary,NORTH,2024,6,Male,32,89.1,89.8,2025-12-30
+Lincoln Elementary,NORTH,2024,6,Female,36,69.8,88.4,2025-12-30
+Lincoln Elementary,EAST,2024,7,Male,28,88.2,86.5,2025-12-30
+Lincoln Elementary,SOUTH,2024,7,Female,22,95.6,93.9,2025-12-30
+Lincoln Elementary,SOUTH,2024,8,Male,38,92.3,91.6,2025-12-30
+Lincoln Elementary,SOUTH,2024,8,Female,33,77.0,98.0,2025-12-30
+Lincoln Elementary,SOUTH,2024,9,Male,29,71.9,94.5,2025-12-30
+Lincoln Elementary,EAST,2024,9,Female,45,82.6,94.7,2025-12-30
+Lincoln Elementary,EAST,2024,10,Male,44,96.3,93.9,2025-12-30
+Lincoln Elementary,NORTH,2024,10,Female,45,79.5,97.6,2025-12-30
+Lincoln Elementary,EAST,2024,11,Male,37,91.4,91.1,2025-12-30
+Lincoln Elementary,SOUTH,2024,11,Female,37,70.4,96.5,2025-12-30
+Lincoln Elementary,SOUTH,2024,12,Male,38,96.2,92.0,2025-12-30
+Lincoln Elementary,SOUTH,2024,12,Female,43,90.3,92.3,2025-12-30
+Washington High School,WEST,2024,K,Male,17,82.1,89.8,2025-12-30
+Washington High School,SOUTH,2024,K,Female,26,64.4,88.3,2025-12-30
+Washington High School,NORTH,2024,1,Male,35,72.8,90.9,2025-12-30
+Washington High School,SOUTH,2024,1,Female,19,77.2,93.1,2025-12-30
+Washington High School,SOUTH,2024,2,Male,25,84.3,85.4,2025-12-30
+Washington High School,WEST,2024,2,Female,31,81.3,92.8,2025-12-30
+Washington High School,SOUTH,2024,3,Male,34,80.0,94.5,2025-12-30
+Washington High School,CENTRAL,2024,3,Female,33,83.8,89.9,2025-12-30
+Washington High School,WEST,2024,4,Male,30,74.4,88.4,2025-12-30
+Washington High School,EAST,2024,4,Female,25,83.3,88.6,2025-12-30
+Washington High School,WEST,2024,5,Male,33,67.5,95.9,2025-12-30
+Washington High School,NORTH,2024,5,Female,15,67.7,93.5,2025-12-30
+Washington High School,NORTH,2024,6,Male,22,74.6,96.8,2025-12-30
+Washington High School,SOUTH,2024,6,Female,29,90.7,96.1,2025-12-30
+Washington High School,NORTH,2024,7,Male,21,79.4,91.6,2025-12-30
+Washington High School,NORTH,2024,7,Female,39,78.5,87.3,2025-12-30
+Washington High School,NORTH,2024,8,Male,22,78.8,94.3,2025-12-30
+Washington High School,WEST,2024,8,Female,30,86.5,88.0,2025-12-30
+Washington High School,CENTRAL,2024,9,Male,39,76.9,91.0,2025-12-30
+Washington High School,EAST,2024,9,Female,37,71.3,91.6,2025-12-30
+Washington High School,SOUTH,2024,10,Male,41,93.1,92.7,2025-12-30
+Washington High School,WEST,2024,10,Female,40,84.5,86.2,2025-12-30
+Washington High School,NORTH,2024,11,Male,43,83.2,97.5,2025-12-30
+Washington High School,NORTH,2024,11,Female,31,79.4,93.9,2025-12-30
+Washington High School,CENTRAL,2024,12,Male,43,75.5,87.7,2025-12-30
+Washington High School,WEST,2024,12,Female,27,86.2,86.9,2025-12-30
+Roosevelt Middle School,WEST,2024,K,Male,25,84.5,90.9,2025-12-30
+Roosevelt Middle School,CENTRAL,2024,K,Female,32,72.2,94.3,2025-12-30
+Roosevelt Middle School,WEST,2024,1,Male,28,82.0,94.5,2025-12-30
+Roosevelt Middle School,NORTH,2024,1,Female,18,100.0,89.5,2025-12-30
+Roosevelt Middle School,CENTRAL,2024,2,Male,15,79.8,97.9,2025-12-30
+Roosevelt Middle School,EAST,2024,2,Female,23,91.4,94.5,2025-12-30
+Roosevelt Middle School,CENTRAL,2024,3,Male,16,73.2,88.8,2025-12-30
+Roosevelt Middle School,SOUTH,2024,3,Female,29,80.6,93.5,2025-12-30
+Roosevelt Middle School,CENTRAL,2024,4,Male,31,73.0,90.9,2025-12-30
+Roosevelt Middle School,WEST,2024,4,Female,28,68.9,91.2,2025-12-30
+Roosevelt Middle School,WEST,2024,5,Male,31,74.7,90.6,2025-12-30
+Roosevelt Middle School,SOUTH,2024,5,Female,33,89.5,91.1,2025-12-30
+Roosevelt Middle School,SOUTH,2024,6,Male,25,73.6,89.1,2025-12-30
+Roosevelt Middle School,CENTRAL,2024,6,Female,35,94.3,90.2,2025-12-30
+Roosevelt Middle School,SOUTH,2024,7,Male,33,85.2,85.2,2025-12-30
+Roosevelt Middle School,SOUTH,2024,7,Female,33,74.7,94.5,2025-12-30
+Roosevelt Middle School,CENTRAL,2024,8,Male,34,80.3,91.8,2025-12-30
+Roosevelt Middle School,SOUTH,2024,8,Female,23,80.9,91.6,2025-12-30
+Roosevelt Middle School,CENTRAL,2024,9,Male,35,92.1,90.5,2025-12-30
+Roosevelt Middle School,NORTH,2024,9,Female,25,92.1,88.7,2025-12-30
+Roosevelt Middle School,EAST,2024,10,Male,33,77.7,96.7,2025-12-30
+Roosevelt Middle School,WEST,2024,10,Female,25,79.2,95.9,2025-12-30
+Roosevelt Middle School,NORTH,2024,11,Male,40,74.1,88.8,2025-12-30
+Roosevelt Middle School,SOUTH,2024,11,Female,27,68.9,88.4,2025-12-30
+Roosevelt Middle School,EAST,2024,12,Male,33,96.7,86.2,2025-12-30
+Roosevelt Middle School,WEST,2024,12,Female,43,74.5,93.1,2025-12-30
+Jefferson Elementary,CENTRAL,2024,K,Male,20,89.2,95.1,2025-12-30
+Jefferson Elementary,NORTH,2024,K,Female,35,66.1,93.8,2025-12-30
+Jefferson Elementary,NORTH,2024,1,Male,32,97.0,85.6,2025-12-30
+Jefferson Elementary,NORTH,2024,1,Female,30,76.1,88.4,2025-12-30
+Jefferson Elementary,NORTH,2024,2,Male,27,99.4,92.3,2025-12-30
+Jefferson Elementary,EAST,2024,2,Female,29,74.5,94.5,2025-12-30
+Jefferson Elementary,NORTH,2024,3,Male,16,85.3,94.8,2025-12-30
+Jefferson Elementary,EAST,2024,3,Female,20,65.6,86.7,2025-12-30
+Jefferson Elementary,WEST,2024,4,Male,18,77.8,96.8,2025-12-30
+Jefferson Elementary,CENTRAL,2024,4,Female,29,76.8,86.9,2025-12-30
+Jefferson Elementary,WEST,2024,5,Male,32,84.7,90.0,2025-12-30
+Jefferson Elementary,SOUTH,2024,5,Female,16,87.8,88.2,2025-12-30
+Jefferson Elementary,WEST,2024,6,Male,29,90.2,95.9,2025-12-30
+Jefferson Elementary,NORTH,2024,6,Female,36,96.2,89.4,2025-12-30
+Jefferson Elementary,EAST,2024,7,Male,29,66.3,87.3,2025-12-30
+Jefferson Elementary,EAST,2024,7,Female,20,82.3,90.5,2025-12-30
+Jefferson Elementary,SOUTH,2024,8,Male,24,82.0,93.7,2025-12-30
+Jefferson Elementary,WEST,2024,8,Female,21,83.7,97.5,2025-12-30
+Jefferson Elementary,CENTRAL,2024,9,Male,31,64.1,89.9,2025-12-30
+Jefferson Elementary,WEST,2024,9,Female,42,77.4,97.7,2025-12-30
+Jefferson Elementary,CENTRAL,2024,10,Male,32,86.6,93.7,2025-12-30
+Jefferson Elementary,SOUTH,2024,10,Female,41,83.4,87.9,2025-12-30
+Jefferson Elementary,EAST,2024,11,Male,35,92.4,87.3,2025-12-30
+Jefferson Elementary,SOUTH,2024,11,Female,25,68.3,94.3,2025-12-30
+Jefferson Elementary,SOUTH,2024,12,Male,41,87.7,90.8,2025-12-30
+Jefferson Elementary,NORTH,2024,12,Female,38,99.6,85.9,2025-12-30
+Madison High School,NORTH,2024,K,Male,22,80.8,97.3,2025-12-30
+Madison High School,WEST,2024,K,Female,29,68.9,89.5,2025-12-30
+Madison High School,NORTH,2024,1,Male,29,78.9,90.8,2025-12-30
+Madison High School,EAST,2024,1,Female,33,96.7,97.9,2025-12-30
+Madison High School,WEST,2024,2,Male,23,72.6,95.9,2025-12-30
+Madison High School,EAST,2024,2,Female,21,77.2,92.2,2025-12-30
+Madison High School,EAST,2024,3,Male,20,87.8,91.8,2025-12-30
+Madison High School,SOUTH,2024,3,Female,16,99.4,91.6,2025-12-30
+Madison High School,NORTH,2024,4,Male,23,70.3,97.9,2025-12-30
+Madison High School,EAST,2024,4,Female,20,94.6,93.3,2025-12-30
+Madison High School,CENTRAL,2024,5,Male,35,95.0,86.9,2025-12-30
+Madison High School,NORTH,2024,5,Female,27,83.8,87.2,2025-12-30
+Madison High School,NORTH,2024,6,Male,40,71.5,95.8,2025-12-30
+Madison High School,CENTRAL,2024,6,Female,35,97.1,97.2,2025-12-30
+Madison High School,WEST,2024,7,Male,25,90.1,93.6,2025-12-30
+Madison High School,SOUTH,2024,7,Female,28,81.6,89.8,2025-12-30
+Madison High School,SOUTH,2024,8,Male,21,85.0,97.8,2025-12-30
+Madison High School,WEST,2024,8,Female,27,94.8,86.4,2025-12-30
+Madison High School,SOUTH,2024,9,Male,37,65.4,92.8,2025-12-30
+Madison High School,NORTH,2024,9,Female,29,70.1,95.8,2025-12-30
+Madison High School,EAST,2024,10,Male,39,90.9,92.2,2025-12-30
+Madison High School,SOUTH,2024,10,Female,43,70.2,89.1,2025-12-30
+Madison High School,WEST,2024,11,Male,30,74.6,86.6,2025-12-30
+Madison High School,CENTRAL,2024,11,Female,30,71.4,97.4,2025-12-30
+Madison High School,NORTH,2024,12,Male,45,83.5,92.4,2025-12-30
+Madison High School,CENTRAL,2024,12,Female,40,89.4,85.5,2025-12-30
+Monroe Middle School,CENTRAL,2024,K,Male,30,76.3,97.5,2025-12-30
+Monroe Middle School,NORTH,2024,K,Female,33,81.6,86.2,2025-12-30
+Monroe Middle School,WEST,2024,1,Male,15,80.7,97.2,2025-12-30
+Monroe Middle School,NORTH,2024,1,Female,23,84.3,95.6,2025-12-30
+Monroe Middle School,WEST,2024,2,Male,34,82.9,96.5,2025-12-30
+Monroe Middle School,EAST,2024,2,Female,35,69.3,96.1,2025-12-30
+Monroe Middle School,EAST,2024,3,Male,32,83.7,94.2,2025-12-30
+Monroe Middle School,EAST,2024,3,Female,35,75.3,87.8,2025-12-30
+Monroe Middle School,NORTH,2024,4,Male,17,72.0,89.6,2025-12-30
+Monroe Middle School,EAST,2024,4,Female,20,76.0,89.5,2025-12-30
+Monroe Middle School,SOUTH,2024,5,Male,30,89.8,85.2,2025-12-30
+Monroe Middle School,SOUTH,2024,5,Female,26,69.7,94.5,2025-12-30
+Monroe Middle School,WEST,2024,6,Male,39,91.3,95.2,2025-12-30
+Monroe Middle School,SOUTH,2024,6,Female,30,88.9,88.7,2025-12-30
+Monroe Middle School,NORTH,2024,7,Male,36,69.1,96.4,2025-12-30
+Monroe Middle School,SOUTH,2024,7,Female,27,73.9,91.6,2025-12-30
+Monroe Middle School,NORTH,2024,8,Male,35,88.3,86.3,2025-12-30
+Monroe Middle School,NORTH,2024,8,Female,35,90.6,97.9,2025-12-30
+Monroe Middle School,CENTRAL,2024,9,Male,40,96.9,86.7,2025-12-30
+Monroe Middle School,NORTH,2024,9,Female,42,69.6,88.9,2025-12-30
+Monroe Middle School,SOUTH,2024,10,Male,27,68.9,93.3,2025-12-30
+Monroe Middle School,EAST,2024,10,Female,36,73.5,91.3,2025-12-30
+Monroe Middle School,NORTH,2024,11,Male,34,73.0,87.9,2025-12-30
+Monroe Middle School,WEST,2024,11,Female,36,86.8,95.1,2025-12-30
+Monroe Middle School,SOUTH,2024,12,Male,39,73.7,88.4,2025-12-30
+Monroe Middle School,NORTH,2024,12,Female,29,90.0,85.9,2025-12-30
+Adams Elementary,NORTH,2024,K,Male,15,68.4,91.6,2025-12-30
+Adams Elementary,CENTRAL,2024,K,Female,21,79.9,86.3,2025-12-30
+Adams Elementary,WEST,2024,1,Male,27,77.5,96.5,2025-12-30
+Adams Elementary,CENTRAL,2024,1,Female,31,92.4,86.9,2025-12-30
+Adams Elementary,CENTRAL,2024,2,Male,18,70.0,92.4,2025-12-30
+Adams Elementary,WEST,2024,2,Female,18,90.2,93.9,2025-12-30
+Adams Elementary,CENTRAL,2024,3,Male,16,91.6,92.5,2025-12-30
+Adams Elementary,SOUTH,2024,3,Female,33,67.8,94.3,2025-12-30
+Adams Elementary,CENTRAL,2024,4,Male,29,78.2,91.5,2025-12-30
+Adams Elementary,CENTRAL,2024,4,Female,27,78.3,93.8,2025-12-30
+Adams Elementary,NORTH,2024,5,Male,23,89.4,94.5,2025-12-30
+Adams Elementary,EAST,2024,5,Female,28,87.9,91.8,2025-12-30
+Adams Elementary,CENTRAL,2024,6,Male,35,69.6,85.2,2025-12-30
+Adams Elementary,EAST,2024,6,Female,30,91.5,94.3,2025-12-30
+Adams Elementary,NORTH,2024,7,Male,29,88.7,87.3,2025-12-30
+Adams Elementary,WEST,2024,7,Female,30,85.8,90.0,2025-12-30
+Adams Elementary,CENTRAL,2024,8,Male,23,93.5,88.3,2025-12-30
+Adams Elementary,NORTH,2024,8,Female,20,89.1,95.1,2025-12-30
+Adams Elementary,WEST,2024,9,Male,34,91.1,88.7,2025-12-30
+Adams Elementary,SOUTH,2024,9,Female,37,71.0,87.6,2025-12-30
+Adams Elementary,EAST,2024,10,Male,33,92.5,89.9,2025-12-30
+Adams Elementary,NORTH,2024,10,Female,29,80.0,89.8,2025-12-30
+Adams Elementary,CENTRAL,2024,11,Male,38,95.9,86.8,2025-12-30
+Adams Elementary,SOUTH,2024,11,Female,40,81.9,93.6,2025-12-30
+Adams Elementary,NORTH,2024,12,Male,36,94.2,96.6,2025-12-30
+Adams Elementary,NORTH,2024,12,Female,27,81.0,91.3,2025-12-30
+Jackson High School,CENTRAL,2024,K,Male,31,89.4,92.4,2025-12-30
+Jackson High School,CENTRAL,2024,K,Female,18,69.9,97.4,2025-12-30
+Jackson High School,EAST,2024,1,Male,27,69.0,87.4,2025-12-30
+Jackson High School,EAST,2024,1,Female,30,100.0,94.5,2025-12-30
+Jackson High School,NORTH,2024,2,Male,32,80.5,98.0,2025-12-30
+Jackson High School,EAST,2024,2,Female,27,92.6,87.8,2025-12-30
+Jackson High School,EAST,2024,3,Male,31,84.0,93.3,2025-12-30
+Jackson High School,NORTH,2024,3,Female,29,69.4,85.3,2025-12-30
+Jackson High School,EAST,2024,4,Male,22,99.7,92.2,2025-12-30
+Jackson High School,NORTH,2024,4,Female,25,70.7,90.2,2025-12-30
+Jackson High School,EAST,2024,5,Male,17,71.0,94.7,2025-12-30
+Jackson High School,SOUTH,2024,5,Female,20,67.0,94.9,2025-12-30
+Jackson High School,EAST,2024,6,Male,21,88.7,97.1,2025-12-30
+Jackson High School,CENTRAL,2024,6,Female,20,74.0,97.2,2025-12-30
+Jackson High School,WEST,2024,7,Male,33,75.7,92.6,2025-12-30
+Jackson High School,NORTH,2024,7,Female,22,85.4,87.8,2025-12-30
+Jackson High School,NORTH,2024,8,Male,40,75.3,90.2,2025-12-30
+Jackson High School,SOUTH,2024,8,Female,25,83.2,94.4,2025-12-30
+Jackson High School,SOUTH,2024,9,Male,37,84.4,86.3,2025-12-30
+Jackson High School,EAST,2024,9,Female,39,77.2,96.2,2025-12-30
+Jackson High School,SOUTH,2024,10,Male,45,97.7,89.7,2025-12-30
+Jackson High School,CENTRAL,2024,10,Female,34,87.2,93.4,2025-12-30
+Jackson High School,SOUTH,2024,11,Male,29,67.7,97.7,2025-12-30
+Jackson High School,SOUTH,2024,11,Female,38,86.4,88.7,2025-12-30
+Jackson High School,SOUTH,2024,12,Male,26,92.3,89.6,2025-12-30
+Jackson High School,CENTRAL,2024,12,Female,40,74.4,95.4,2025-12-30
+Van Buren Middle School,EAST,2024,K,Male,35,63.7,93.1,2025-12-30
+Van Buren Middle School,SOUTH,2024,K,Female,20,72.1,87.5,2025-12-30
+Van Buren Middle School,CENTRAL,2024,1,Male,18,94.6,96.1,2025-12-30
+Van Buren Middle School,WEST,2024,1,Female,22,93.1,97.1,2025-12-30
+Van Buren Middle School,EAST,2024,2,Male,18,87.9,94.2,2025-12-30
+Van Buren Middle School,WEST,2024,2,Female,18,84.0,86.5,2025-12-30
+Van Buren Middle School,WEST,2024,3,Male,17,83.5,96.2,2025-12-30
+Van Buren Middle School,NORTH,2024,3,Female,25,90.5,93.7,2025-12-30
+Van Buren Middle School,NORTH,2024,4,Male,34,81.7,96.2,2025-12-30
+Van Buren Middle School,EAST,2024,4,Female,17,96.0,95.3,2025-12-30
+Van Buren Middle School,EAST,2024,5,Male,32,90.3,89.1,2025-12-30
+Van Buren Middle School,SOUTH,2024,5,Female,23,81.8,86.0,2025-12-30
+Van Buren Middle School,WEST,2024,6,Male,37,70.5,93.0,2025-12-30
+Van Buren Middle School,CENTRAL,2024,6,Female,31,86.0,85.8,2025-12-30
+Van Buren Middle School,CENTRAL,2024,7,Male,38,82.0,85.8,2025-12-30
+Van Buren Middle School,CENTRAL,2024,7,Female,21,73.7,88.2,2025-12-30
+Van Buren Middle School,CENTRAL,2024,8,Male,24,85.1,93.9,2025-12-30
+Van Buren Middle School,SOUTH,2024,8,Female,37,73.1,87.5,2025-12-30
+Van Buren Middle School,EAST,2024,9,Male,33,92.1,86.4,2025-12-30
+Van Buren Middle School,CENTRAL,2024,9,Female,37,79.8,93.0,2025-12-30
+Van Buren Middle School,SOUTH,2024,10,Male,30,84.1,89.4,2025-12-30
+Van Buren Middle School,NORTH,2024,10,Female,41,70.8,87.2,2025-12-30
+Van Buren Middle School,SOUTH,2024,11,Male,40,82.7,89.1,2025-12-30
+Van Buren Middle School,EAST,2024,11,Female,28,73.8,85.4,2025-12-30
+Van Buren Middle School,EAST,2024,12,Male,31,97.9,87.2,2025-12-30
+Van Buren Middle School,WEST,2024,12,Female,39,68.4,90.8,2025-12-30
